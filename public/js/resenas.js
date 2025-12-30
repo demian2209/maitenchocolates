@@ -56,6 +56,25 @@ async function cargarResenas() {
     }
     
     console.log(`✅ Total de reseñas a mostrar: ${resenasData.length}`);
+
+
+
+
+    // Agrega esto:
+    console.log('=== VERIFICACIÓN DE FOTOS ===');
+    resenasData.forEach((r, i) => {
+      console.log(`${i+1}. ${r.author_name}`);
+      console.log(`   Foto: ${r.profile_photo_url}`);
+      console.log(`   Tipo: ${r.profile_photo_url?.includes('googleusercontent') ? 'Google' : 'SVG/Placeholder'}`);
+    });
+
+
+
+
+
+
+
+
     
     // Mostrar todas las reseñas en consola
     resenasData.forEach((r, i) => {
@@ -89,6 +108,14 @@ function mostrarResenas() {
   
   // Primero crear el HTML
   const tarjetasHTML = resenasActuales.map((review, index) => {
+    // Procesar URL de Google para agregar parámetro de tamaño correcto
+    let photoUrl = review.profile_photo_url;
+    if (photoUrl && photoUrl.includes('googleusercontent')) {
+      // Limpiar parámetros existentes y agregar el correcto
+      photoUrl = photoUrl.split('=s')[0] + '=s100-c';
+      console.log(`Foto procesada para ${review.author_name}: ${photoUrl}`);
+    }
+    
     return `
       <div class="maiten_card_item_v0${(index % 3) + 1}">
         <span class="maiten_quote_icon_kq">&ldquo;</span>
@@ -100,7 +127,7 @@ function mostrarResenas() {
         <div class="maiten_author_row_z9">
           <div class="maiten_avatar_circle_g${(index % 3) + 1}">
             <img 
-              src="${review.profile_photo_url}" 
+              src="${photoUrl}" 
               alt="${review.author_name}"
               class="maiten_avatar_img_r8"
               data-index="${start + index}"
@@ -144,6 +171,7 @@ function mostrarResenas() {
     const imagenes = container.querySelectorAll('.maiten_avatar_img_r8');
     imagenes.forEach((img, localIndex) => {
       img.addEventListener('error', function() {
+        console.log(`Error cargando imagen para: ${this.alt}`);
         const reviewIndex = parseInt(this.getAttribute('data-index'));
         const review = resenasData[reviewIndex];
         const nombres = review.author_name.split(' ');
@@ -161,6 +189,11 @@ function mostrarResenas() {
     });
   }, 100);
 }
+
+
+
+
+
 function generarEstrellas(rating) {
   const estrellaLlena = '★';
   const estrellaVacia = '☆';
