@@ -1,9 +1,13 @@
 // server.js
+require('dotenv').config(); // AGREGAR ESTA LÍNEA AL INICIO
+
+
 const express = require('express');
 const path = require('path');
 const fetch = require('node-fetch');
 const app = express();
-const PORT = 3000;
+const PORT = process.env.PORT || 3000;
+
 
 // Middleware
 app.use(express.json());
@@ -45,8 +49,8 @@ app.post('/api/contacto', (req, res) => {
 
 // API para obtener reseñas de Google
 app.get('/api/resenas', async (req, res) => {
-  const PLACE_ID = 'ChIJYW5aD-WBZJYRncqYMKzAm3I';
-  const API_KEY = 'AIzaSyAGFFmXfMOnjre_-cQ79n5tFVR-ySoeMnc';
+  const PLACE_ID = process.env.GOOGLE_PLACE_ID;  
+  const API_KEY = process.env.GOOGLE_PLACES_API_KEY;  
   
   try {
     const url = `https://maps.googleapis.com/maps/api/place/details/json?place_id=${PLACE_ID}&fields=reviews,rating,user_ratings_total,name&key=${API_KEY}&language=es`;
