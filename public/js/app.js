@@ -68,3 +68,18 @@ if (document.readyState === 'loading') {
   cargarProyectos();
   inicializarFormulario();
 }
+
+
+
+
+
+
+
+// Ocultar tooltip de WhatsApp después de 10 segundos
+setTimeout(() => {
+  const tooltip = document.getElementById('whatsappTooltip');
+  if (tooltip) {
+    tooltip.classList.add('hidden');
+  }
+}, 10000);
+
