@@ -283,34 +283,60 @@
 
 <div class="contacto_maiten_contenedor_general" id="contacto">
 
-  <div class="contacto_maiten_columna_formulario">
+<div class="contacto_maiten_columna_formulario">
 
-    <h2 class="contacto_maiten_titulo">Conversemos</h2>
-    <p class="contacto_maiten_subtitulo">
-      Estamos aquí para responder tus preguntas
-    </p>
+  <h2 class="contacto_maiten_titulo">Conversemos</h2>
+  <p class="contacto_maiten_subtitulo">
+    Estamos aquí para responder tus preguntas
+  </p>
+
+  <form id="contactoForm">
 
     <div class="contacto_maiten_grupo">
-      <label class="contacto_maiten_label">Nombre</label>
-      <input class="contacto_maiten_input" type="text" placeholder="Tu nombre completo">
+      <label class="contacto_maiten_label" for="nombre">Nombre</label>
+      <input
+        class="contacto_maiten_input"
+        type="text"
+        id="nombre"
+        name="nombre"
+        placeholder="Tu nombre completo"
+        required
+      >
     </div>
 
     <div class="contacto_maiten_grupo">
-      <label class="contacto_maiten_label">Email</label>
-      <input class="contacto_maiten_input" type="email" placeholder="tu@email.com">
+      <label class="contacto_maiten_label" for="email">Email</label>
+      <input
+        class="contacto_maiten_input"
+        type="email"
+        id="email"
+        name="email"
+        placeholder="tu@email.com"
+        required
+      >
     </div>
 
     <div class="contacto_maiten_grupo">
-      <label class="contacto_maiten_label">Mensaje</label>
-      <textarea class="contacto_maiten_textarea" placeholder="Cuéntanos cómo podemos ayudarte..."></textarea>
+      <label class="contacto_maiten_label" for="mensaje">Mensaje</label>
+      <textarea
+        class="contacto_maiten_textarea"
+        id="mensaje"
+        name="mensaje"
+        maxlength="500"
+        required
+        placeholder="Cuéntanos cómo podemos ayudarte..."
+      ></textarea>
       <span class="contacto_maiten_contador">0/500 caracteres</span>
     </div>
 
-    <button class="contacto_maiten_boton_enviar">
+    <button type="submit" class="contacto_maiten_boton_enviar">
       Enviar mensaje
     </button>
 
-  </div>
+  </form>
+
+</div>
+
 
   <div class="contacto_maiten_columna_info">
 
@@ -476,7 +502,7 @@
     <script src="/js/app.js"></script>
     <script src="/js/productos.js"></script>
     <script src="/js/resenas.js"></script>
-
+    <script src="/js/formulario.js"></script>
 
 
 </body>
