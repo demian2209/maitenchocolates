@@ -1,0 +1,23 @@
+# robots.txt para Maitén Chocolates
+
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /*.json$
+
+# Sitemaps
+Sitemap: https://www.maitenchocolates.cl/sitemap.xml
+
+# Bots específicos
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /imagenes/
+
+User-agent: Bingbot
+Allow: /
+
+# Rastreo de frecuencia
+Crawl-delay: 1

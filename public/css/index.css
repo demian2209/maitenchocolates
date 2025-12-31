@@ -1488,9 +1488,7 @@
     padding:28px 30px 18px 30px;
   }
   .maiten_footer_bottom{ padding: 18px 30px; flex-direction:column; gap:12px; align-items:center; text-align:center; }
-  .maiten_bottom_right{ order:3; }
-  .maiten_bottom_left{ order:1; }
-  .maiten_bottom_center{ order:2; }
+
 }
 
 
@@ -1814,4 +1812,121 @@
 
 .error-mensaje button {
     margin-top: 1rem;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Overlay para la alerta */
+.alert-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s, visibility 0.3s;
+}
+
+.alert-overlay.show {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* Alerta personalizada */
+.custom-alert {
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  max-width: 400px;
+  width: 90%;
+  text-align: center;
+  transform: scale(0.7);
+  transition: transform 0.3s;
+}
+
+.alert-overlay.show .custom-alert {
+  transform: scale(1);
+}
+
+.alert-icon {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 40px;
+}
+
+.alert-icon.success {
+  background: #d4edda;
+  color: #28a745;
+}
+
+.alert-icon.error {
+  background: #f8d7da;
+  color: #dc3545;
+}
+
+.alert-icon.success::before {
+  content: '✓';
+}
+
+.alert-icon.error::before {
+  content: '✕';
+}
+
+.alert-title {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.alert-message {
+  font-size: 16px;
+  color: #666;
+  margin-bottom: 25px;
+  line-height: 1.5;
+}
+
+.alert-button {
+  width: 100%;
+  padding: 12px 30px;
+  background: #6b4423;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.alert-button:hover {
+  transform: translateY(-2px);
+  background: #5a3a1e;
+}
+
+.alert-button:active {
+  transform: translateY(0);
 }

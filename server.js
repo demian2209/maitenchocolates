@@ -148,3 +148,83 @@ app.listen(PORT, () => {
   console.log(`✅ Servidor: http://localhost:${PORT}`);
   console.log(`✅ Supabase conectado`);
 });
+
+
+
+
+
+
+
+
+
+// Agregar estas rutas a tu server.js después de las rutas principales
+
+// Ruta para robots.txt
+app.get('/robots.txt', (req, res) => {
+  res.type('text/plain');
+  res.send(`# robots.txt para Maitén Chocolates
+
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /*.json$
+
+# Sitemaps
+Sitemap: https://www.maitenchocolates.cl/sitemap.xml
+
+# Bots específicos
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /imagenes/
+
+User-agent: Bingbot
+Allow: /
+
+# Rastreo de frecuencia
+Crawl-delay: 1`);
+});
+
+// Ruta para sitemap.xml
+app.get('/sitemap.xml', (req, res) => {
+  res.type('application/xml');
+  res.send(`<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  
+  <url>
+    <loc>https://www.maitenchocolates.cl/</loc>
+    <lastmod>${new Date().toISOString().split('T')[0]}</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://www.maitenchocolates.cl/imagenes/hero.jpg</image:loc>
+      <image:title>Maitén Chocolates - Interior acogedor</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://www.maitenchocolates.cl/#menu</loc>
+    <lastmod>${new Date().toISOString().split('T')[0]}</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://www.maitenchocolates.cl/#galeria</loc>
+    <lastmod>${new Date().toISOString().split('T')[0]}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://www.maitenchocolates.cl/#contacto</loc>
+    <lastmod>${new Date().toISOString().split('T')[0]}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+</urlset>`);
+});

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  
+  <!-- Página principal -->
+  <url>
+    <loc>https://www.maitenchocolates.cl/</loc>
+    <lastmod>2025-01-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://www.maitenchocolates.cl/imagenes/hero.jpg</image:loc>
+      <image:title>Maitén Chocolates - Interior acogedor</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.maitenchocolates.cl/imagenes/logo.jpg</image:loc>
+      <image:title>Logo Maitén Chocolates</image:title>
+    </image:image>
+  </url>
+
+  <!-- Sección Menú -->
+  <url>
+    <loc>https://www.maitenchocolates.cl/#menu</loc>
+    <lastmod>2025-01-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Sección Galería -->
+  <url>
+    <loc>https://www.maitenchocolates.cl/#galeria</loc>
+    <lastmod>2025-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Sección Sobre Nosotros -->
+  <url>
+    <loc>https://www.maitenchocolates.cl/#sobre</loc>
+    <lastmod>2025-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Sección Testimonios -->
+  <url>
+    <loc>https://www.maitenchocolates.cl/#opiniones</loc>
+    <lastmod>2025-01-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Sección Contacto -->
+  <url>
+    <loc>https://www.maitenchocolates.cl/#contacto</loc>
+    <lastmod>2025-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+</urlset>
