@@ -3541,7 +3541,7 @@ p.lead {
 
 
 
-/* FOOTER - RESPONSIVE DESIGN */
+/* FOOTER - RESPONSIVE DESIGN COMPLETO */
 
 .maiten_footer {
   --maiten-bg: #4a2e26;
@@ -3559,10 +3559,10 @@ p.lead {
 .maiten_footer_inner {
   display: grid;
   grid-template-columns: 320px 1fr 1fr 1fr;
-  gap: 80px;
-  padding: 48px 60px 28px 60px;
+  gap: 100px;
+  padding: 48px 72px 28px 72px;
   max-width: 1200px;
-  margin: 0 auto;
+  margin: 0;
   align-items: start;
 }
 
@@ -3585,7 +3585,7 @@ p.lead {
 .maiten_tagline {
   margin: 16px 0 20px 0;
   color: var(--maiten-muted);
-  font-size: clamp(13px, 2vw, 14px);
+  font-size: 14px;
   line-height: 1.4;
 }
 
@@ -3618,7 +3618,7 @@ p.lead {
   border: 0;
   outline: none;
   color: var(--maiten-text);
-  font-size: clamp(13px, 2vw, 14px);
+  font-size: 14px;
   padding: 6px 8px;
 }
 
@@ -3662,7 +3662,7 @@ p.lead {
   color: var(--maiten-accent);
   font-weight: 600;
   margin: 0 0 18px 0;
-  font-size: clamp(15px, 2vw, 16px);
+  font-size: 16px;
 }
 
 /* Lista de enlaces */
@@ -3680,7 +3680,7 @@ p.lead {
   text-decoration: none;
   color: var(--maiten-text);
   opacity: 0.92;
-  font-size: clamp(13px, 2vw, 14px);
+  font-size: 14px;
   display: inline-block;
   white-space: nowrap;
   transition: all 0.3s ease;
@@ -3690,7 +3690,6 @@ p.lead {
 .maiten_link:focus {
   color: var(--maiten-accent);
   opacity: 1;
-  transform: translateX(2px);
 }
 
 /* Divider fino */
@@ -3704,20 +3703,20 @@ p.lead {
 .maiten_footer_bottom {
   max-width: 1200px;
   margin: 14px auto 18px auto;
-  padding: 18px 60px;
+  padding: 18px 72px;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 20px;
   box-sizing: border-box;
   color: var(--maiten-muted);
-  font-size: clamp(12px, 2vw, 13px);
+  font-size: 13px;
 }
 
 /* Bottom center: iconos circulares */
 .maiten_bottom_center {
   display: flex;
-  gap: 12px;
+  gap: 14px;
   align-items: center;
 }
 
@@ -3725,8 +3724,8 @@ p.lead {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 38px;
-  height: 38px;
+  width: 40px;
+  height: 40px;
   border-radius: 50%;
   border: 1px solid rgba(255, 255, 255, 0.06);
   text-decoration: none;
@@ -3739,9 +3738,8 @@ p.lead {
 
 .maiten_social_btn:hover,
 .maiten_social_btn:focus {
-  background: rgba(255, 255, 255, 0.06);
+  background: rgba(255, 255, 255, 0.02);
   color: var(--maiten-accent);
-  transform: translateY(-2px);
   outline: none;
 }
 
@@ -3750,7 +3748,7 @@ p.lead {
   color: var(--maiten-muted);
   text-decoration: none;
   margin: 0 8px;
-  font-size: clamp(12px, 2vw, 13px);
+  font-size: 13px;
   transition: color 0.3s ease;
 }
 
@@ -3779,7 +3777,7 @@ p.lead {
 
 .todo-columnas {
   display: flex;
-  gap: 80px;
+  gap: 430px;
 }
 
 /* ============================================
@@ -3790,7 +3788,7 @@ p.lead {
 @media (max-width: 374px) {
   .maiten_footer_inner {
     display: block;
-    padding: 24px 15px 18px 15px;
+    padding: 20px 15px 14px 15px;
     max-width: 100%;
   }
 
@@ -3809,35 +3807,15 @@ p.lead {
 
   .maiten_tagline {
     text-align: center;
-    font-size: 13px;
   }
 
   .maiten_subscribe_wrap {
     max-width: 100%;
   }
 
-  .maiten_subscribe_input {
-    font-size: 13px;
-  }
-
-  .maiten_send_btn {
-    width: 34px;
-    height: 34px;
-  }
-
   .todo-columnas {
     flex-direction: column;
     gap: 24px;
-    margin-top: 12px;
-  }
-
-  .maiten_col_title {
-    font-size: 15px;
-    margin-bottom: 14px;
-  }
-
-  .maiten_link {
-    font-size: 13px;
   }
 
   .maiten_footer_bottom {
@@ -3847,20 +3825,9 @@ p.lead {
     text-align: center;
   }
 
-  .maiten_bottom_center {
-    gap: 10px;
-  }
-
   .maiten_social_btn {
     width: 36px;
     height: 36px;
-    font-size: 14px;
-  }
-
-  .maiten_bottom_right {
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
   }
 }
 
@@ -3868,7 +3835,7 @@ p.lead {
 @media (min-width: 375px) and (max-width: 479px) {
   .maiten_footer_inner {
     display: block;
-    padding: 26px 18px 18px 18px;
+    padding: 20px 18px 14px 18px;
     max-width: 100%;
   }
 
@@ -3880,27 +3847,13 @@ p.lead {
     justify-content: center;
   }
 
-  .maiten_logo_img {
-    width: 85px;
-    height: 60px;
-  }
-
   .maiten_tagline {
     text-align: center;
-  }
-
-  .maiten_subscribe_wrap {
-    max-width: 100%;
   }
 
   .todo-columnas {
     flex-direction: column;
     gap: 26px;
-    margin-top: 14px;
-  }
-
-  .maiten_col_title {
-    margin-bottom: 15px;
   }
 
   .maiten_footer_bottom {
@@ -3909,19 +3862,13 @@ p.lead {
     gap: 15px;
     text-align: center;
   }
-
-  .maiten_bottom_right {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-  }
 }
 
 /* Móviles grandes / Phablets (480px - 640px) */
 @media (min-width: 480px) and (max-width: 640px) {
   .maiten_footer_inner {
     display: block;
-    padding: 28px 24px 20px 24px;
+    padding: 20px 24px 14px 24px;
     max-width: 100%;
   }
 
@@ -3933,11 +3880,6 @@ p.lead {
     justify-content: center;
   }
 
-  .maiten_logo_img {
-    width: 90px;
-    height: 63px;
-  }
-
   .maiten_tagline {
     text-align: center;
   }
@@ -3945,21 +3887,13 @@ p.lead {
   .todo-columnas {
     flex-direction: column;
     gap: 28px;
-    margin-top: 16px;
   }
 
   .maiten_footer_bottom {
     flex-direction: column;
-    padding: 17px 24px;
+    padding: 18px 24px;
     gap: 16px;
     text-align: center;
-  }
-
-  .maiten_bottom_right {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 6px 12px;
   }
 }
 
@@ -3969,34 +3903,22 @@ p.lead {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    padding: 36px 40px 26px 40px;
-    gap: 30px;
+    padding: 32px 36px 24px 36px;
+    gap: 24px;
     max-width: 100%;
-  }
-
-  .maiten_col_left {
-    width: 100%;
-    max-width: 400px;
-  }
-
-  .maiten_logo_row {
-    justify-content: flex-start;
-  }
-
-  .maiten_tagline {
-    text-align: left;
   }
 
   .todo-columnas {
     display: flex;
     flex-direction: column;
-    gap: 26px;
+    align-items: flex-start;
+    gap: 20px;
     width: 100%;
   }
 
   .maiten_footer_bottom {
     flex-direction: column;
-    padding: 18px 40px;
+    padding: 18px 36px;
     gap: 18px;
     text-align: center;
   }
@@ -4005,79 +3927,131 @@ p.lead {
 /* Tablets landscape (901px - 1024px) */
 @media (min-width: 901px) and (max-width: 1024px) {
   .maiten_footer_inner {
-    grid-template-columns: 280px 1fr 1fr 1fr;
-    gap: 40px;
-    padding: 42px 48px 26px 48px;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    padding: 36px 40px 26px 40px;
+    gap: 32px;
+    max-width: 100%;
+  }
+
+  .maiten_col_left {
+    flex-shrink: 0;
+    width: 240px;
+  }
+
+  .maiten_logo_img {
+    width: 85px;
+    height: 60px;
   }
 
   .todo-columnas {
-    gap: 40px;
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 45px;
+    align-items: flex-start;
+    justify-content: space-between;
+    flex: 1;
+  }
+
+  .maiten_col_title {
+    font-size: 15px;
+  }
+
+  .maiten_link {
+    font-size: 13px;
   }
 
   .maiten_footer_bottom {
-    padding: 18px 48px;
+    padding: 18px 40px;
   }
 }
 
-/* Laptops pequeñas (1025px - 1279px) */
-@media (min-width: 1025px) and (max-width: 1279px) {
+/* Laptops pequeñas (1025px - 1199px) */
+@media (min-width: 1025px) and (max-width: 1199px) {
+  .maiten_footer_inner {
+    grid-template-columns: 280px 1fr 1fr 1fr;
+    gap: 40px;
+    padding: 42px 45px 26px 45px;
+  }
+
+  .maiten_logo_img {
+    width: 90px;
+    height: 63px;
+  }
+
+  .maiten_col_left {
+    max-width: 280px;
+  }
+
+  .todo-columnas {
+    gap: 60px;
+  }
+
+  .maiten_footer_bottom {
+    padding: 18px 45px;
+  }
+}
+
+/* Laptops estándar (1200px - 1365px) */
+@media (min-width: 1200px) and (max-width: 1365px) {
   .maiten_footer_inner {
     grid-template-columns: 300px 1fr 1fr 1fr;
     gap: 60px;
-    padding: 45px 52px 28px 52px;
+    padding: 45px 50px 28px 50px;
   }
 
   .todo-columnas {
-    gap: 60px;
+    gap: 120px;
   }
 
   .maiten_footer_bottom {
-    padding: 18px 52px;
+    padding: 18px 50px;
   }
 }
 
-/* Laptops estándar (1280px - 1439px) */
-@media (min-width: 1280px) and (max-width: 1439px) {
+/* Laptops grandes (1366px - 1599px) */
+@media (min-width: 1366px) and (max-width: 1599px) {
   .maiten_footer_inner {
     grid-template-columns: 310px 1fr 1fr 1fr;
-    gap: 70px;
-    padding: 46px 56px 28px 56px;
+    gap: 75px;
+    padding: 46px 55px 28px 55px;
   }
 
   .todo-columnas {
-    gap: 70px;
+    gap: 200px;
   }
 
   .maiten_footer_bottom {
-    padding: 18px 56px;
+    padding: 18px 55px;
   }
 }
 
-/* Pantallas grandes (1440px - 1919px) */
-@media (min-width: 1440px) and (max-width: 1919px) {
+/* Pantallas grandes (1600px - 1919px) */
+@media (min-width: 1600px) and (max-width: 1919px) {
   .maiten_footer_inner {
     grid-template-columns: 315px 1fr 1fr 1fr;
-    gap: 75px;
-    padding: 48px 58px 28px 58px;
+    gap: 85px;
+    padding: 48px 60px 28px 60px;
   }
 
   .todo-columnas {
-    gap: 75px;
+    gap: 300px;
   }
 
   .maiten_footer_bottom {
-    padding: 18px 58px;
+    padding: 18px 60px;
   }
 }
 
-/* Pantallas extra grandes (1920px+) - TAMAÑOS ORIGINALES CORREGIDOS */
+/* Pantallas extra grandes (1920px+) - VALORES ORIGINALES */
 @media (min-width: 1920px) {
   .maiten_footer_inner {
     grid-template-columns: 320px 1fr 1fr 1fr; /* Original */
     gap: 100px; /* Original */
     padding: 48px 72px 28px 72px; /* Original */
     max-width: 1200px; /* Original */
-    margin: 0 auto; /* 👈 CENTRADO */
+    margin: 0; /* Original */
   }
 
   .maiten_logo_img {
@@ -4099,10 +4073,6 @@ p.lead {
     height: 36px; /* Original */
   }
 
-  .maiten_send_icon {
-    font-size: 14px; /* Original */
-  }
-
   .maiten_col_title {
     font-size: 16px; /* Original */
     margin: 0 0 18px 0; /* Original */
@@ -4116,8 +4086,8 @@ p.lead {
     margin-bottom: 10px; /* Original */
   }
 
-  .maiten_footer_divider {
-    margin: 10px 0 0 0; /* Original */
+  .todo-columnas {
+    gap: 430px; /* Original */
   }
 
   .maiten_footer_bottom {
@@ -4125,53 +4095,28 @@ p.lead {
     margin: 14px auto 18px auto; /* Original */
     padding: 18px 72px; /* Original */
     font-size: 13px; /* Original */
-    gap: 20px; /* Original */
   }
 
   .maiten_social_btn {
     width: 40px; /* Original */
     height: 40px; /* Original */
-    font-size: 16px; /* Original */
   }
 
   .maiten_bottom_center {
     gap: 14px; /* Original */
   }
-
-  .maiten_small_link {
-    font-size: 13px; /* Original */
-    margin: 0 8px; /* Original */
-  }
-
-  .maiten_sep {
-    margin: 0 6px; /* Original */
-  }
-
-  /* 👇 IMPORTANTE: Mantener el gap original entre las columnas de navegación */
-  .todo-columnas {
-    gap: 100px; /* Original - ajustado para que se vea igual que tu diseño */
-  }
 }
 
 /* Optimización para touch devices */
 @media (hover: none) and (pointer: coarse) {
-  .maiten_send_btn {
-    width: 40px;
-    height: 40px;
-  }
-
+  .maiten_send_btn,
   .maiten_social_btn {
     width: 42px;
     height: 42px;
   }
-
-  .maiten_link:hover {
-    transform: none;
-  }
 }
 
 /* CIERRE FOOTER */
-
 
 
 
@@ -4215,10 +4160,198 @@ p.lead {
 
 
 
+/* ============================================
+   ANIMACIONES DE ENTRADA - OPCIÓN 1
+   Fade In + Slide Up
+   ============================================ */
+
+/* Clase base para elementos animados */
+.animate-on-scroll {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+/* Estado visible */
+.animate-on-scroll.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Delays progresivos para múltiples elementos */
+.animate-on-scroll:nth-child(1) { transition-delay: 0.1s; }
+.animate-on-scroll:nth-child(2) { transition-delay: 0.2s; }
+.animate-on-scroll:nth-child(3) { transition-delay: 0.3s; }
+.animate-on-scroll:nth-child(4) { transition-delay: 0.4s; }
+.animate-on-scroll:nth-child(5) { transition-delay: 0.5s; }
+.animate-on-scroll:nth-child(6) { transition-delay: 0.6s; }
+
+/* Variantes para diferentes direcciones */
+.animate-slide-left {
+  opacity: 0;
+  transform: translateX(-50px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.animate-slide-left.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.animate-slide-right {
+  opacity: 0;
+  transform: translateX(50px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.animate-slide-right.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
 
 
 
 
+
+
+
+
+
+
+
+
+
+
+/* ============================================
+   ANIMACIONES DE ENTRADA - OPCIÓN 2
+   Scale + Fade (Zoom In)
+   ============================================ */
+
+.animate-scale {
+  opacity: 0;
+  transform: scale(0.85);
+  transition: opacity 0.7s cubic-bezier(0.4, 0, 0.2, 1), 
+              transform 0.7s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.animate-scale.visible {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* Variante: Scale desde arriba */
+.animate-scale-down {
+  opacity: 0;
+  transform: scale(0.9) translateY(-30px);
+  transition: opacity 0.7s ease-out, transform 0.7s ease-out;
+}
+
+.animate-scale-down.visible {
+  opacity: 1;
+  transform: scale(1) translateY(0);
+}
+
+/* Para elementos individuales con delays */
+.animate-scale-stagger {
+  opacity: 0;
+  transform: scale(0.9);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.animate-scale-stagger.visible {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.animate-scale-stagger:nth-child(1) { transition-delay: 0.05s; }
+.animate-scale-stagger:nth-child(2) { transition-delay: 0.1s; }
+.animate-scale-stagger:nth-child(3) { transition-delay: 0.15s; }
+.animate-scale-stagger:nth-child(4) { transition-delay: 0.2s; }
+.animate-scale-stagger:nth-child(5) { transition-delay: 0.25s; }
+.animate-scale-stagger:nth-child(6) { transition-delay: 0.3s; }
+
+
+
+
+
+
+
+
+
+
+/* ============================================
+   ANIMACIONES DE ENTRADA - OPCIÓN 3
+   Blur + Fade (Efecto Premium)
+   ============================================ */
+
+.animate-blur {
+  opacity: 0;
+  filter: blur(10px);
+  transform: translateY(30px);
+  transition: opacity 0.9s ease-out, 
+              filter 0.9s ease-out, 
+              transform 0.9s ease-out;
+}
+
+.animate-blur.visible {
+  opacity: 1;
+  filter: blur(0);
+  transform: translateY(0);
+}
+
+/* Variante: Blur desde los lados */
+.animate-blur-left {
+  opacity: 0;
+  filter: blur(8px);
+  transform: translateX(-40px);
+  transition: opacity 0.8s ease-out, 
+              filter 0.8s ease-out, 
+              transform 0.8s ease-out;
+}
+
+.animate-blur-left.visible {
+  opacity: 1;
+  filter: blur(0);
+  transform: translateX(0);
+}
+
+.animate-blur-right {
+  opacity: 0;
+  filter: blur(8px);
+  transform: translateX(40px);
+  transition: opacity 0.8s ease-out, 
+              filter 0.8s ease-out, 
+              transform 0.8s ease-out;
+}
+
+.animate-blur-right.visible {
+  opacity: 1;
+  filter: blur(0);
+  transform: translateX(0);
+}
+
+/* Para cards/elementos múltiples */
+.animate-blur-stagger {
+  opacity: 0;
+  filter: blur(8px);
+  transform: translateY(25px);
+  transition: opacity 0.7s ease-out, 
+              filter 0.7s ease-out, 
+              transform 0.7s ease-out;
+}
+
+.animate-blur-stagger.visible {
+  opacity: 1;
+  filter: blur(0);
+  transform: translateY(0);
+}
+
+.animate-blur-stagger:nth-child(1) { transition-delay: 0.08s; }
+.animate-blur-stagger:nth-child(2) { transition-delay: 0.16s; }
+.animate-blur-stagger:nth-child(3) { transition-delay: 0.24s; }
+.animate-blur-stagger:nth-child(4) { transition-delay: 0.32s; }
+.animate-blur-stagger:nth-child(5) { transition-delay: 0.4s; }
+.animate-blur-stagger:nth-child(6) { transition-delay: 0.48s; }
 
 
 
