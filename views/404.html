@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>404 - Página no encontrada | Maitén Chocolates</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+
+    <!-- Favicon -->
+  <link rel="icon" type="image/webp" sizes="32x32" href="/imagenes/logo.webp">
+  <link rel="icon" type="image/webp" sizes="16x16" href="/imagenes/logo.webp">
+  <link rel="apple-touch-icon" href="/imagenes/logo.webp">
+
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Montserrat', sans-serif;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #f5ede6 0%, #e8ddd3 100%);
+      padding: 20px;
+    }
+
+    .container-404 {
+      text-align: center;
+      max-width: 600px;
+      width: 100%;
+
+    }
+
+    .logo-404 {
+      width: 120px;
+      height: 120px;
+      margin: 0 auto 30px;
+      background: #4a2c2a;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 10px 40px rgba(74, 44, 42, 0.2);
+      animation: float 3s ease-in-out infinite;
+    }
+
+    .logo-404 img {
+      width: 120px;
+      height: auto;
+      filter: brightness(0) invert(1);
+    }
+
+    @keyframes float {
+      0%, 100% {
+        transform: translateY(0);
+      }
+      50% {
+        transform: translateY(-10px);
+      }
+    }
+
+    .error-code {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(5rem, 15vw, 10rem);
+      font-weight: 700;
+      color: #4a2c2a;
+      line-height: 1;
+      margin-bottom: 20px;
+      text-shadow: 3px 3px 0 rgba(202, 162, 127, 0.3);
+      letter-spacing: -5px;
+    }
+
+    .error-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.5rem, 4vw, 2.5rem);
+      color: #5a3b2a;
+      margin-bottom: 15px;
+      font-weight: 600;
+    }
+
+    .error-message {
+      font-size: clamp(1rem, 2vw, 1.125rem);
+      color: #6b5a4a;
+      margin-bottom: 40px;
+      line-height: 1.6;
+    }
+
+    .chocolate-icon {
+      font-size: 3rem;
+      margin: 20px 0;
+      animation: rotate 4s linear infinite;
+    }
+
+    @keyframes rotate {
+      0% {
+        transform: rotate(0deg);
+      }
+      100% {
+        transform: rotate(360deg);
+      }
+    }
+
+    .btn-group {
+      display: flex;
+      gap: 15px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-top: 30px;
+    }
+
+    .btn-404 {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px 32px;
+      border-radius: 50px;
+      font-weight: 600;
+      font-size: 1rem;
+      text-decoration: none;
+      transition: all 0.3s ease;
+      min-width: 180px;
+    }
+
+    .btn-primary-404 {
+      background: #6aa05b;
+      color: white;
+      border: 2px solid #6aa05b;
+      box-shadow: 0 4px 15px rgba(106, 160, 91, 0.3);
+    }
+
+    .btn-primary-404:hover {
+      background: #5a8f4d;
+      border-color: #5a8f4d;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(106, 160, 91, 0.4);
+    }
+
+    .btn-secondary-404 {
+      background: transparent;
+      color: #4a2c2a;
+      border: 2px solid #4a2c2a;
+    }
+
+    .btn-secondary-404:hover {
+      background: #4a2c2a;
+      color: white;
+      transform: translateY(-2px);
+    }
+
+    .helpful-links {
+      margin-top: 50px;
+      padding-top: 30px;
+      border-top: 1px solid rgba(74, 44, 42, 0.1);
+    }
+
+    .helpful-links h3 {
+      font-size: 1rem;
+      color: #6b5a4a;
+      margin-bottom: 15px;
+      font-weight: 600;
+    }
+
+    .links-list {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      flex-wrap: wrap;
+      list-style: none;
+    }
+
+    .links-list a {
+      color: #8d786b;
+      text-decoration: none;
+      font-size: 0.95rem;
+      transition: color 0.3s ease;
+    }
+
+    .links-list a:hover {
+      color: #4a2c2a;
+      text-decoration: underline;
+    }
+
+    /* Decoración de chocolates flotantes */
+    .chocolate-decoration {
+      position: fixed;
+      font-size: 2rem;
+      opacity: 0.15;
+      animation: fall 15s linear infinite;
+      pointer-events: none;
+    }
+
+    @keyframes fall {
+      0% {
+        transform: translateY(-100vh) rotate(0deg);
+      }
+      100% {
+        transform: translateY(100vh) rotate(360deg);
+      }
+    }
+
+    .chocolate-decoration:nth-child(1) {
+      left: 10%;
+      animation-duration: 12s;
+      animation-delay: 0s;
+    }
+
+    .chocolate-decoration:nth-child(2) {
+      left: 30%;
+      animation-duration: 15s;
+      animation-delay: 2s;
+    }
+
+    .chocolate-decoration:nth-child(3) {
+      left: 50%;
+      animation-duration: 18s;
+      animation-delay: 4s;
+    }
+
+    .chocolate-decoration:nth-child(4) {
+      left: 70%;
+      animation-duration: 14s;
+      animation-delay: 1s;
+    }
+
+    .chocolate-decoration:nth-child(5) {
+      left: 90%;
+      animation-duration: 16s;
+      animation-delay: 3s;
+    }
+
+    @media (max-width: 640px) {
+      .error-code {
+        letter-spacing: -3px;
+      }
+
+      .btn-404 {
+        width: 100%;
+        min-width: auto;
+      }
+
+      .btn-group {
+        flex-direction: column;
+      }
+
+      .links-list {
+        flex-direction: column;
+        gap: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Decoración de chocolates flotantes -->
+  <div class="chocolate-decoration">🍫</div>
+  <div class="chocolate-decoration">🍫</div>
+  <div class="chocolate-decoration">🍫</div>
+  <div class="chocolate-decoration">🍫</div>
+  <div class="chocolate-decoration">🍫</div>
+
+  <div class="container-404">
+    <!-- Logo -->
+    <div class="logo-404">
+      <img src="imagenes/logo-sinfondo.webp"  alt="Maitén Chocolates">
+    </div>
+
+    <!-- Código de error -->
+    <h1 class="error-code">404</h1>
+
+    <!-- Título -->
+    <h2 class="error-title">¡Ups! Esta página se derritió</h2>
+
+    <!-- Mensaje -->
+    <p class="error-message">
+      Parece que la página que buscas no existe o fue movida. <br>
+      Pero no te preocupes, tenemos muchos chocolates esperándote en nuestro menú.
+    </p>
+
+    <!-- Icono de chocolate -->
+    <div class="chocolate-icon">🍫</div>
+
+    <!-- Botones -->
+    <div class="btn-group">
+      <a href="/" class="btn-404 btn-primary-404">Volver al Inicio</a>
+      <a href="/#menu" class="btn-404 btn-secondary-404">Ver Menú</a>
+    </div>
+
+  </div>
+
+  <script>
+    // Redirección automática después de 10 segundos (opcional)
+    setTimeout(() => {
+      console.log('Redirigiendo al inicio en 10 segundos...');
+    }, 10000);
+  </script>
+
+
+  <script src="/js/proteccion.js"></script>
+
+</body>
+</html>

@@ -34,15 +34,11 @@ app.get('/views/index.html', (req, res) => {
   res.redirect('/');
 });
 
-// ========================================
-// FORMULARIO DE CONTACTO
-// ========================================
-
-// Enviar mensaje de contacto (público)
+// API de contacto
 app.post('/api/contacto', async (req, res) => {
   const { nombre, email, mensaje } = req.body;
   
-  console.log('📩 Recibido:', { nombre, email, mensaje }); // AGREGAR ESTE LOG
+  console.log('📩 Recibido:', { nombre, email, mensaje });
   
   if (!nombre || !email || !mensaje) {
     return res.status(400).json({ 
@@ -60,7 +56,7 @@ app.post('/api/contacto', async (req, res) => {
   }
   
   try {
-    console.log('💾 Guardando en Supabase...'); // AGREGAR ESTE LOG
+    console.log('💾 Guardando en Supabase...');
     
     const { data, error } = await supabase
       .from('contacto')
@@ -68,7 +64,7 @@ app.post('/api/contacto', async (req, res) => {
       .select();
     
     if (error) {
-      console.error('❌ Error Supabase:', error); // ESTE LOG ES CRUCIAL
+      console.error('❌ Error Supabase:', error);
       return res.status(500).json({ 
         exito: false, 
         mensaje: 'Error al enviar el mensaje'
@@ -83,7 +79,7 @@ app.post('/api/contacto', async (req, res) => {
     });
     
   } catch (error) {
-    console.error('❌ Error servidor:', error); // ESTE LOG TAMBIÉN
+    console.error('❌ Error servidor:', error);
     res.status(500).json({ 
       exito: false, 
       mensaje: 'Error en el servidor'
@@ -91,10 +87,7 @@ app.post('/api/contacto', async (req, res) => {
   }
 });
 
-// ========================================
-// RESEÑAS DE GOOGLE
-// ========================================
-
+// API de reseñas de Google
 app.get('/api/resenas', async (req, res) => {
   const PLACE_ID = process.env.GOOGLE_PLACE_ID;  
   const API_KEY = process.env.GOOGLE_PLACES_API_KEY;
@@ -138,28 +131,7 @@ app.get('/api/resenas', async (req, res) => {
   }
 });
 
-// Rutas no encontradas
-app.use((req, res) => {
-  res.status(404).json({ error: 'Ruta no encontrada' });
-});
-
-// Iniciar servidor
-app.listen(PORT, () => {
-  console.log(`✅ Servidor: http://localhost:${PORT}`);
-  console.log(`✅ Supabase conectado`);
-});
-
-
-
-
-
-
-
-
-
-// Agregar estas rutas a tu server.js después de las rutas principales
-
-// Ruta para robots.txt
+// Rutas para SEO
 app.get('/robots.txt', (req, res) => {
   res.type('text/plain');
   res.send(`# robots.txt para Maitén Chocolates
@@ -168,63 +140,53 @@ User-agent: *
 Allow: /
 Disallow: /api/
 Disallow: /admin/
-Disallow: /*.json$
 
-# Sitemaps
 Sitemap: https://www.maitenchocolates.cl/sitemap.xml
 
-# Bots específicos
 User-agent: Googlebot
 Allow: /
 
-User-agent: Googlebot-Image
-Allow: /imagenes/
-
-User-agent: Bingbot
-Allow: /
-
-# Rastreo de frecuencia
 Crawl-delay: 1`);
 });
 
-// Ruta para sitemap.xml
 app.get('/sitemap.xml', (req, res) => {
   res.type('application/xml');
   res.send(`<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.maitenchocolates.cl/</loc>
     <lastmod>${new Date().toISOString().split('T')[0]}</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
-    <image:image>
-      <image:loc>https://www.maitenchocolates.cl/imagenes/hero.jpg</image:loc>
-      <image:title>Maitén Chocolates - Interior acogedor</image:title>
-    </image:image>
   </url>
-
   <url>
     <loc>https://www.maitenchocolates.cl/#menu</loc>
-    <lastmod>${new Date().toISOString().split('T')[0]}</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
-
   <url>
     <loc>https://www.maitenchocolates.cl/#galeria</loc>
-    <lastmod>${new Date().toISOString().split('T')[0]}</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-
   <url>
     <loc>https://www.maitenchocolates.cl/#contacto</loc>
-    <lastmod>${new Date().toISOString().split('T')[0]}</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-
 </urlset>`);
+});
+
+// ========================================
+// MANEJO DE ERRORES 404 (AL FINAL)
+// ========================================
+
+app.use((req, res) => {
+  res.status(404).sendFile(path.join(__dirname, 'views', '404.html'));
+});
+
+// Iniciar servidor
+app.listen(PORT, () => {
+  console.log(`✅ Servidor: http://localhost:${PORT}`);
+  console.log(`✅ Supabase conectado`);
 });
