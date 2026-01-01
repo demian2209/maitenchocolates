@@ -7,7 +7,8 @@
     }
 
     *{box-sizing:border-box}
-    html,body{height:100%;margin:0;font-family:Montserrat,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial}
+    html,body{height:100%;margin:0;font-family:Montserrat,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial;
+    scroll-behavior: smooth;}
 
     /* NAV 
     .topbar{
@@ -3103,6 +3104,7 @@ p.lead {
   opacity: 0;
   visibility: hidden;
   transition: opacity 0.3s, visibility 0.3s;
+  font-family:'Playfair Display', Georgia, serif; ;
 }
 
 .alert-overlay.show {
