@@ -37,10 +37,13 @@
 
 
 
-/* HERO - RESPONSIVE DESIGN */
+/* ============================================
+   HERO - CORRECCIÓN RESPONSIVE COMPLETA
+   ============================================ */
+
 .hero {
   min-height: 100vh;
-  min-height: 97svh; /* Para móviles modernos */
+  min-height: 100svh; /* Para móviles modernos */
   position: relative;
   display: flex;
   align-items: center;
@@ -57,7 +60,8 @@
   object-fit: cover;
   z-index: 0;
 }
-/* Dark overlay para legibilidad */
+
+/* Dark overlay */
 .hero::before {
   content: "";
   position: absolute;
@@ -86,7 +90,7 @@
 .hero-logo {
   width: 180px !important;
   height: auto;
-  margin: 0 auto 32px;
+  margin: 0 auto 35px;
   display: block;
   filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.3));
   position: relative;
@@ -95,21 +99,22 @@
 
 .badge {
   display: inline-block;
-  padding: 8px 20px;
+  padding: 10px 22px;
   border-radius: 28px;
   border: 2px solid rgba(255, 255, 255, 0.18);
   background: rgba(255, 255, 255, 0.04);
-  font-size: 13px;
+  font-size: 14px;
   color: #5b4637;
-  margin-bottom: 20px;
+  margin-bottom: 22px;
   background-color: #e7dcd2;
   max-width: 90%;
+  line-height: 1.3;
 }
 
 h1 {
   font-family: 'Playfair Display', Georgia, serif;
   font-weight: 700;
-  font-size: clamp(36px, 8vw, 96px); /* Escala fluida */
+  font-size: clamp(36px, 8vw, 96px);
   line-height: 0.95;
   margin: 0 0 16px;
   color: var(--muted-white);
@@ -124,7 +129,7 @@ h1 span {
 p.lead {
   margin: 0 auto 24px;
   color: rgba(255, 255, 255, 0.9);
-  font-size: clamp(15px, 3.5vw, 21px); /* Escala fluida */
+  font-size: clamp(15px, 3.5vw, 21px);
   max-width: 680px;
   line-height: 1.5;
   padding: 0 10px;
@@ -185,89 +190,172 @@ p.lead {
 }
 
 /* ============================================
-   RESPONSIVE BREAKPOINTS
+   RESPONSIVE BREAKPOINTS ESPECÍFICOS
    ============================================ */
 
-/* Móviles pequeños (320px - 374px) */
-@media (max-width: 374px) {
-  .hero-inner {
-    padding: 40px 16px 60px;
-    margin-top: -60px;
-  }
-  
-  .hero-logo {
-    width: 140px !important;
-    margin-bottom: 24px;
-    top: -10px;
-  }
-  
-  .badge {
-    font-size: 12px;
-    padding: 7px 16px;
-  }
-  
-  h1 span {
-    margin-bottom: 16px;
-  }
-  
-  .btn {
-    padding: 11px 20px;
-    min-width: 120px;
-    font-size: 14px;
-  }
-  
-  .cta {
-    gap: 12px;
-  }
-}
-
-/* Móviles estándar (375px - 479px) */
-@media (min-width: 375px) and (max-width: 479px) {
+/* Redmi Note 8 Pro y dispositivos similares (393px - 430px) */
+@media (min-width: 393px) and (max-width: 430px) {
   .hero-inner {
     padding: 50px 18px 70px;
-    margin-top: -70px;
+    margin-top: -60px;
   }
-  
+
   .hero-logo {
     width: 160px !important;
     margin-bottom: 28px;
-    top: -12px;
+    top: -10px;
   }
-  
+
   .badge {
     font-size: 13px;
+    padding: 9px 18px;
+    max-width: 85%;
   }
-  
+
+  h1 {
+    font-size: 40px;
+    line-height: 1;
+    margin-bottom: 14px;
+  }
+
   h1 span {
     margin-bottom: 18px;
   }
+
+  p.lead {
+    font-size: 16px;
+    margin-bottom: 22px;
+    padding: 0 8px;
+  }
+
+  .cta {
+    gap: 12px;
+    margin-top: 18px;
+  }
+
+  .btn {
+    padding: 13px 26px;
+    font-size: 15px;
+    min-width: 135px;
+  }
 }
 
-/* Móviles grandes / Phablets (480px - 767px) */
-@media (min-width: 480px) and (max-width: 767px) {
+/* Móviles muy pequeños (< 375px) */
+@media (max-width: 374px) {
+  .hero-inner {
+    padding: 40px 15px 60px;
+    margin-top: -50px;
+  }
+
+  .hero-logo {
+    width: 140px !important;
+    margin-bottom: 24px;
+    top: 0;
+  }
+
+  .badge {
+    font-size: 12px;
+    padding: 8px 16px;
+    max-width: 90%;
+  }
+
+  h1 {
+    font-size: 36px;
+    line-height: 1.05;
+  }
+
+  h1 span {
+    margin-bottom: 16px;
+  }
+
+  p.lead {
+    font-size: 15px;
+  }
+
+  .btn {
+    padding: 12px 22px;
+    font-size: 14px;
+    min-width: 125px;
+  }
+
+  .cta {
+    gap: 10px;
+  }
+}
+
+/* Móviles pequeños (375px - 392px) */
+@media (min-width: 375px) and (max-width: 392px) {
+  .hero-inner {
+    padding: 45px 16px 65px;
+    margin-top: -55px;
+  }
+
+  .hero-logo {
+    width: 150px !important;
+    margin-bottom: 26px;
+    top: -5px;
+  }
+
+  .badge {
+    font-size: 13px;
+    padding: 9px 18px;
+  }
+
+  h1 {
+    font-size: 38px;
+  }
+
+  h1 span {
+    margin-bottom: 17px;
+  }
+
+  p.lead {
+    font-size: 15px;
+  }
+
+  .btn {
+    padding: 12px 24px;
+    min-width: 130px;
+  }
+}
+
+/* Móviles grandes / Phablets (431px - 767px) */
+@media (min-width: 431px) and (max-width: 767px) {
   .hero-inner {
     padding: 56px 24px 80px;
-    margin-top: -75px;
+    margin-top: -70px;
   }
-  
+
   .hero-logo {
-    width: 190px !important;
+    width: 180px !important;
     margin-bottom: 32px;
     top: -15px;
   }
-  
+
   .badge {
     font-size: 14px;
-    padding: 9px 22px;
+    padding: 10px 22px;
   }
-  
+
+  h1 {
+    font-size: 46px;
+  }
+
   h1 span {
     margin-bottom: 20px;
   }
-  
+
+  p.lead {
+    font-size: 17px;
+  }
+
   .btn {
-    padding: 12px 26px;
+    padding: 13px 28px;
     min-width: 140px;
+  }
+
+  .cta {
+    gap: 14px;
   }
 }
 
@@ -277,199 +365,95 @@ p.lead {
     padding: 64px 32px 90px;
     margin-top: -85px;
   }
-  
+
   .hero-logo {
-    width: 210px !important;
+    width: 200px !important;
     margin-bottom: 36px;
     top: -20px;
   }
-  
-  .badge {
-    font-size: 14px;
-    padding: 10px 24px;
-  }
-  
+
   h1 {
-    font-size: 64px;
-    margin-bottom: 18px;
+    font-size: 60px;
   }
-  
+
   h1 span {
     margin-bottom: 24px;
   }
-  
+
   p.lead {
     font-size: 19px;
   }
-  
+
   .btn {
-    padding: 13px 28px;
+    padding: 14px 30px;
     min-width: 145px;
   }
-  
+
   .cta {
     gap: 16px;
   }
 }
 
-/* Tablets landscape / Laptops pequeñas (1024px - 1279px) */
-@media (min-width: 1024px) and (max-width: 1279px) {
-  .hero-inner {
-    padding: 68px 40px 100px;
-    margin-top: -90px;
-  }
-  
-  .hero-logo {
-    width: 220px !important;
-    margin-bottom: 38px;
-    top: -25px;
-  }
-  
-  h1 {
-    font-size: 76px;
-  }
-  
-  h1 span {
-    margin-bottom: 26px;
-  }
-  
-  p.lead {
-    font-size: 20px;
-  }
-  
-  .btn {
-    padding: 14px 30px;
-    min-width: 150px;
-  }
-  
-  .cta {
-    gap: 18px;
-  }
-}
-
-/* Laptops estándar (1280px - 1439px) */
-@media (min-width: 1280px) and (max-width: 1439px) {
-  .hero-inner {
-    padding: 70px 48px 110px;
-    margin-top: -95px;
-  }
-  
-  .hero-logo {
-    width: 230px !important;
-    margin-bottom: 40px;
-    top: -28px;
-  }
-  
-  h1 {
-    font-size: 84px;
-  }
-  
-  h1 span {
-    margin-bottom: 28px;
-  }
-}
-
-/* Pantallas grandes (1440px - 1919px) */
-@media (min-width: 1440px) and (max-width: 1919px) {
-  .hero-inner {
-    padding: 72px 56px 120px;
-    margin-top: -100px;
-  }
-  
-  .hero-logo {
-    width: 240px !important;
-    top: -30px;
-  }
-  
-  h1 {
-    font-size: 92px;
-  }
-  
-  h1 span {
-    margin-bottom: 30px;
-  }
-}
-
-/* Pantallas extra grandes (1920px+) */
-@media (min-width: 1920px) {
-  .hero-inner {
-    padding: 72px 56px 120px;
-    margin-top: -100px;
-    max-width: 1180px; /* Tamaño original */
-  }
-  
-  .hero-logo {
-    width: 230px !important; /* Tamaño original */
-    top: -30px;
-  }
-  
-  h1 {
-    font-size: 96px; /* Tamaño original */
-  }
-  
-  h1 span {
-    margin-bottom: 30px;
-  }
-  
-  p.lead {
-    font-size: 21px; /* Tamaño original */
-    max-width: 680px; /* Tamaño original */
-  }
-  
-  .btn {
-    padding: 14px 30px; /* Tamaño original */
-    min-width: 140px; /* Tamaño original */
-    font-size: 15px;
-  }
-
-  .cta {
-    gap: 18px;
-    margin-top: 22px;
-  }
-}
+/* Resto de breakpoints... (mantén los que ya tienes) */
 
 /* Orientación landscape en móviles */
-@media (max-height: 600px) and (orientation: landscape) {
+@media (max-height: 650px) and (orientation: landscape) {
   .hero {
     min-height: auto;
   }
-  
+
   .hero-inner {
-    padding: 40px 20px 50px;
-    margin-top: -40px;
+    padding: 35px 20px 45px;
+    margin-top: -30px;
   }
-  
+
   .hero-logo {
     width: 120px !important;
-    margin-bottom: 20px;
-    top: -5px;
+    margin-bottom: 18px;
+    top: 0;
   }
-  
+
   h1 {
     font-size: 32px !important;
     line-height: 1.1;
   }
-  
+
   h1 span {
-    margin-bottom: 12px;
+    margin-bottom: 10px;
   }
-  
+
   p.lead {
     font-size: 14px;
     margin-bottom: 16px;
   }
-  
+
+  .badge {
+    font-size: 12px;
+    padding: 7px 14px;
+  }
+
   .btn {
     padding: 10px 18px;
     font-size: 13px;
+    min-width: 110px;
   }
-  
-  .below-hero {
-    height: 40px;
+
+  .cta {
+    gap: 10px;
+    margin-top: 14px;
   }
 }
 
-/* CIERRE HERO */
+/* Touch optimization */
+@media (hover: none) and (pointer: coarse) {
+  .btn {
+    min-height: 44px; /* Área táctil mínima recomendada */
+  }
+}
+
+
+
+
 
 
 
