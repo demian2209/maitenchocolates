@@ -266,44 +266,51 @@
 
 
 
-    <!-- HERO MAIN -->
-  <main>
-    <section class="hero" role="banner">
+<!-- HERO MAIN -->
+<main>
+  <section class="hero" role="banner">
+    <picture>
+      <!--  Celulares  -->
+      <source 
+        media="(max-width: 768px)" 
+        srcset="imagenes/hero-celular.jpg"
+      >
+      
+      <!--  desktop -->
       <img 
-        src="imagenes/hero.webp" 
+        src="imagenes/hero-dekstop.webp" 
         alt="Imagen principal Maitén Chocolates"
         class="hero-img"
         decoding="async"
       >
+    </picture>
 
-      <div class="hero-inner">
-        <!-- NUEVA IMAGEN CENTRADA AQUÍ -->
-          <img 
-            src="imagenes/logo-sinfondo.webp" 
-            alt="Logo Maitén Chocolates"
-            class="hero-logo"
-            decoding="async"
-          >
-        
-        <div class="badge animate-on-scroll">Hecho en San Vicente de Tagua Tagua</div>
+    <div class="hero-inner">
+      <!-- Logo centrado -->
+      <img 
+        src="imagenes/logo-sinfondo.webp" 
+        alt="Logo Maitén Chocolates"
+        class="hero-logo animate-on-scroll"
+        decoding="async"
+      >
+      
+      <div class="badge animate-on-scroll">Hecho en San Vicente de Tagua Tagua</div>
 
-        <h1 class="animate-on-scroll">
-          Sabores que cuentan
-          <span>historias</span>
-        </h1>
+      <h1 class="animate-on-scroll">
+        Sabores que cuentan
+        <span>historias</span>
+      </h1>
 
-        <p class="lead animate-on-scroll">Chocolates artesanales y un espacio para compartir</p>
+      <p class="lead animate-on-scroll">Chocolates artesanales y un espacio para compartir</p>
 
-        <div class="cta animate-on-scroll">
-          <a href="#menu" class="btn btn-primary">Ver Menú</a>
-          <a href="#galeria" class="btn btn-outline">Galería</a>
-        </div>
+      <div class="cta animate-on-scroll">
+        <a href="#menu" class="btn btn-primary">Ver Menú</a>
+        <a href="#galeria" class="btn btn-outline">Galería</a>
       </div>
-    </section>
-  </main>
-
-    <!-- CIERRE HERO MAIN -->
-
+    </div>
+  </section>
+</main>
+<!-- CIERRE HERO MAIN -->
 
 
 
@@ -739,7 +746,7 @@
     <div class="maiten_bottom_center">
       <a class="maiten_social_btn" href="https://www.instagram.com/maiten_chocolates/" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
       <a class="maiten_social_btn" href="https://www.facebook.com/p/Mait%C3%A9n-Chocolates-100081142969616/" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
-      <a class="maiten_social_btn" href="#" aria-label="Whatsapp"><i class="bi bi-whatsapp"></i></a>
+      <a class="maiten_social_btn" href="https://wa.me/56952034275" aria-label="Whatsapp"><i class="bi bi-whatsapp"></i></a>
     </div>
   </div>
 </footer>
