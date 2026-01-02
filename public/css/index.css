@@ -4407,15 +4407,21 @@ p.lead {
 
 
 /* ============================================
-   ANIMACIONES DE ENTRADA - OPCIÓN 1
-   Fade In + Slide Up
+   ANIMACIONES DE ENTRADA - CORREGIDAS
+   Sin overflow horizontal
    ============================================ */
+
+/* IMPORTANTE: Prevenir scroll horizontal */
+body {
+  overflow-x: hidden;
+}
 
 /* Clase base para elementos animados */
 .animate-on-scroll {
   opacity: 0;
-  transform: translateY(50px);
+  transform: translateY(30px); /* 👈 REDUCIDO de 50px a 30px */
   transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+  will-change: opacity, transform; /* 👈 MEJORA PERFORMANCE */
 }
 
 /* Estado visible */
@@ -4435,8 +4441,9 @@ p.lead {
 /* Variantes para diferentes direcciones */
 .animate-slide-left {
   opacity: 0;
-  transform: translateX(-50px);
+  transform: translateX(-30px); /* 👈 REDUCIDO de -50px a -30px */
   transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+  will-change: opacity, transform;
 }
 
 .animate-slide-left.visible {
@@ -4446,27 +4453,15 @@ p.lead {
 
 .animate-slide-right {
   opacity: 0;
-  transform: translateX(50px);
+  transform: translateX(30px); /* 👈 REDUCIDO de 50px a 30px */
   transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+  will-change: opacity, transform;
 }
 
 .animate-slide-right.visible {
   opacity: 1;
   transform: translateX(0);
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 /* ============================================
    ANIMACIONES DE ENTRADA - OPCIÓN 2
@@ -4475,9 +4470,10 @@ p.lead {
 
 .animate-scale {
   opacity: 0;
-  transform: scale(0.85);
+  transform: scale(0.9); /* 👈 AJUSTADO de 0.85 a 0.9 */
   transition: opacity 0.7s cubic-bezier(0.4, 0, 0.2, 1), 
               transform 0.7s cubic-bezier(0.4, 0, 0.2, 1);
+  will-change: opacity, transform;
 }
 
 .animate-scale.visible {
@@ -4488,8 +4484,9 @@ p.lead {
 /* Variante: Scale desde arriba */
 .animate-scale-down {
   opacity: 0;
-  transform: scale(0.9) translateY(-30px);
+  transform: scale(0.95) translateY(-20px); /* 👈 REDUCIDO */
   transition: opacity 0.7s ease-out, transform 0.7s ease-out;
+  will-change: opacity, transform;
 }
 
 .animate-scale-down.visible {
@@ -4500,8 +4497,9 @@ p.lead {
 /* Para elementos individuales con delays */
 .animate-scale-stagger {
   opacity: 0;
-  transform: scale(0.9);
+  transform: scale(0.95); /* 👈 AJUSTADO de 0.9 a 0.95 */
   transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+  will-change: opacity, transform;
 }
 
 .animate-scale-stagger.visible {
@@ -4516,15 +4514,6 @@ p.lead {
 .animate-scale-stagger:nth-child(5) { transition-delay: 0.25s; }
 .animate-scale-stagger:nth-child(6) { transition-delay: 0.3s; }
 
-
-
-
-
-
-
-
-
-
 /* ============================================
    ANIMACIONES DE ENTRADA - OPCIÓN 3
    Blur + Fade (Efecto Premium)
@@ -4532,11 +4521,12 @@ p.lead {
 
 .animate-blur {
   opacity: 0;
-  filter: blur(10px);
-  transform: translateY(30px);
+  filter: blur(8px); /* 👈 REDUCIDO de 10px a 8px */
+  transform: translateY(20px); /* 👈 REDUCIDO de 30px a 20px */
   transition: opacity 0.9s ease-out, 
               filter 0.9s ease-out, 
               transform 0.9s ease-out;
+  will-change: opacity, filter, transform;
 }
 
 .animate-blur.visible {
@@ -4548,11 +4538,12 @@ p.lead {
 /* Variante: Blur desde los lados */
 .animate-blur-left {
   opacity: 0;
-  filter: blur(8px);
-  transform: translateX(-40px);
+  filter: blur(6px); /* 👈 REDUCIDO de 8px a 6px */
+  transform: translateX(-25px); /* 👈 REDUCIDO de -40px a -25px */
   transition: opacity 0.8s ease-out, 
               filter 0.8s ease-out, 
               transform 0.8s ease-out;
+  will-change: opacity, filter, transform;
 }
 
 .animate-blur-left.visible {
@@ -4563,11 +4554,12 @@ p.lead {
 
 .animate-blur-right {
   opacity: 0;
-  filter: blur(8px);
-  transform: translateX(40px);
+  filter: blur(6px); /* 👈 REDUCIDO de 8px a 6px */
+  transform: translateX(25px); /* 👈 REDUCIDO de 40px a 25px */
   transition: opacity 0.8s ease-out, 
               filter 0.8s ease-out, 
               transform 0.8s ease-out;
+  will-change: opacity, filter, transform;
 }
 
 .animate-blur-right.visible {
@@ -4579,11 +4571,12 @@ p.lead {
 /* Para cards/elementos múltiples */
 .animate-blur-stagger {
   opacity: 0;
-  filter: blur(8px);
-  transform: translateY(25px);
+  filter: blur(6px); /* 👈 REDUCIDO de 8px a 6px */
+  transform: translateY(20px); /* 👈 REDUCIDO de 25px a 20px */
   transition: opacity 0.7s ease-out, 
               filter 0.7s ease-out, 
               transform 0.7s ease-out;
+  will-change: opacity, filter, transform;
 }
 
 .animate-blur-stagger.visible {
@@ -4599,6 +4592,96 @@ p.lead {
 .animate-blur-stagger:nth-child(5) { transition-delay: 0.4s; }
 .animate-blur-stagger:nth-child(6) { transition-delay: 0.48s; }
 
+/* ============================================
+   PREVENIR OVERFLOW EN CONTENEDORES
+   ============================================ */
+
+/* Asegurar que las secciones no causen overflow */
+.hero,
+.pastry-menu-container,
+.gallery-custom-section,
+.maiten-section,
+.maiten_testimonials_container_x7a2,
+.contacto_maiten_contenedor_general {
+  overflow-x: hidden; /* 👈 CRÍTICO */
+}
+
+/* Responsive: Reducir animaciones en móviles */
+@media (max-width: 768px) {
+  /* Animaciones más sutiles en móviles */
+  .animate-on-scroll {
+    transform: translateY(20px); /* Más sutil */
+  }
+
+  .animate-slide-left {
+    transform: translateX(-20px); /* Más sutil */
+  }
+
+  .animate-slide-right {
+    transform: translateX(20px); /* Más sutil */
+  }
+
+  .animate-blur {
+    filter: blur(5px); /* Menos blur */
+    transform: translateY(15px);
+  }
+
+  .animate-blur-left {
+    filter: blur(4px);
+    transform: translateX(-15px);
+  }
+
+  .animate-blur-right {
+    filter: blur(4px);
+    transform: translateX(15px);
+  }
+
+  .animate-blur-stagger {
+    filter: blur(4px);
+    transform: translateY(15px);
+  }
+}
+
+/* Móviles muy pequeños: animaciones mínimas */
+@media (max-width: 480px) {
+  .animate-on-scroll {
+    transform: translateY(15px);
+  }
+
+  .animate-slide-left {
+    transform: translateX(-15px);
+  }
+
+  .animate-slide-right {
+    transform: translateX(15px);
+  }
+
+  .animate-blur,
+  .animate-blur-left,
+  .animate-blur-right,
+  .animate-blur-stagger {
+    filter: blur(3px);
+    transform: translateY(10px);
+  }
+}
+
+/* Prefers Reduced Motion: Respetar preferencias del usuario */
+@media (prefers-reduced-motion: reduce) {
+  .animate-on-scroll,
+  .animate-slide-left,
+  .animate-slide-right,
+  .animate-scale,
+  .animate-scale-down,
+  .animate-scale-stagger,
+  .animate-blur,
+  .animate-blur-left,
+  .animate-blur-right,
+  .animate-blur-stagger {
+    transition: opacity 0.3s ease;
+    transform: none !important;
+    filter: none !important;
+  }
+}
 
 
 
