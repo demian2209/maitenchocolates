@@ -60,6 +60,23 @@
   <link rel="stylesheet" href="/css/index.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
 
+
+
+  <!-- Precarga la imagen hero para mejorar LCP -->
+  <link rel="preload" as="image" href="imagenes/hero-dekstop.webp" type="image/webp" media="(min-width: 769px)">
+  <link rel="preload" as="image" href="imagenes/foto-hero.webp" type="image/webp" media="(max-width: 768px)">
+
+
+
+
+
+
+
+
+
+
+
+
   <!-- Schema.org JSON-LD para Local Business -->
   <script type="application/ld+json">
   {
@@ -270,17 +287,30 @@
 <main>
   <section class="hero" role="banner">
     <picture>
-      <!--  Celulares  -->
+      <!--  Celulares pequeños -->
+      <source 
+        media="(max-width: 480px)" 
+        srcset="imagenes/foto-hero-small.webp"
+        width="480"
+        height="600"
+      >
+      
+      <!--  Tablets y celulares grandes -->
       <source 
         media="(max-width: 768px)" 
         srcset="imagenes/foto-hero.webp"
+        width="768"
+        height="800"
       >
       
-      <!--  desktop -->
+      <!--  Desktop -->
       <img 
         src="imagenes/hero-dekstop.webp" 
         alt="Imagen principal Maitén Chocolates"
         class="hero-img"
+        width="1920"
+        height="1080"
+        fetchpriority="high"
         decoding="async"
       >
     </picture>
@@ -291,6 +321,8 @@
         src="imagenes/logo-sinfondo.webp" 
         alt="Logo Maitén Chocolates"
         class="hero-logo animate-on-scroll"
+        width="300"
+        height="300"
         decoding="async"
       >
       
@@ -392,58 +424,58 @@
         <div class="gallery-masonry-grid">
             <div class="gallery-column">
                 <div class="gallery-item animate-blur-stagger">
-                    <img src="imagenes/galeria/img-1.webp" alt="Proceso artesanal" class="gallery-img" loading="lazy" decoding="async">
+                    <img src="imagenes/galeria/img-1.webp" alt="Proceso artesanal de chocolates Maitén" class="gallery-img" width="600" height="800" loading="lazy" decoding="async">
                 </div>
                 <div class="gallery-item animate-blur-stagger">
-                    <img src="imagenes/galeria/img-2.webp" alt="Local exterior" class="gallery-img" loading="lazy" decoding="async">
+                    <img src="imagenes/galeria/img-2.webp" alt="Fachada del local Maitén Chocolates" class="gallery-img" width="600" height="450" loading="lazy" decoding="async">
                 </div>
                 <div class="gallery-item animate-blur-stagger">
-                    <img src="imagenes/galeria/img-3.webp" alt="Local exterior" class="gallery-img" loading="lazy" decoding="async">
+                    <img src="imagenes/galeria/img-3.webp" alt="Vista exterior del café" class="gallery-img" width="600" height="800" loading="lazy" decoding="async">
                 </div>
                 <div class="gallery-item animate-blur-stagger">
-                    <img src="imagenes/galeria/img-4.webp" alt="Local exterior" class="gallery-img" loading="lazy" decoding="async">
+                    <img src="imagenes/galeria/img-4.webp" alt="Detalle de la entrada del local" class="gallery-img" width="600" height="450" loading="lazy" decoding="async">
                 </div>
                 <div class="gallery-item animate-blur-stagger">
-                    <img src="imagenes/galeria/img-5.webp" alt="Truffles close-up" class="gallery-img" loading="lazy" decoding="async">
-                </div>
-            </div>
-
-            <div class="gallery-column">
-                <div class="gallery-item animate-blur-stagger">
-                    <img src="imagenes/galeria/img-6.webp" alt="Tabletas de chocolate" class="gallery-img" loading="lazy" decoding="async">
-                </div>
-                <div class="gallery-item animate-blur-stagger">
-                    <img src="imagenes/galeria/img-7.webp" alt="Bombones surtidos" class="gallery-img" loading="lazy" decoding="async"> 
-                </div>
-                <div class="gallery-item animate-blur-stagger">
-                    <img src="imagenes/galeria/img-8.webp" alt="Cafe interior with pastries" class="gallery-img" loading="lazy" decoding="async">
-                </div>
-                <div class="gallery-item animate-blur-stagger">
-                    <img src="imagenes/galeria/img-9.webp" alt="Cafe interior with pastries" class="gallery-img" loading="lazy" decoding="async">
-                </div>
-                <div class="gallery-item animate-blur-stagger">
-                    <img src="imagenes/galeria/img-10.webp" alt="Cafe interior with pastries" class="gallery-img" loading="lazy" decoding="async">
+                    <img src="imagenes/galeria/img-5.webp" alt="Trufas de chocolate artesanales" class="gallery-img" width="600" height="600" loading="lazy" decoding="async">
                 </div>
             </div>
 
             <div class="gallery-column">
                 <div class="gallery-item animate-blur-stagger">
-                    <img src="imagenes/galeria/img-11.webp" alt="Cafe interior with pastries" class="gallery-img" loading="lazy" decoding="async">
+                    <img src="imagenes/galeria/img-6.webp" alt="Tabletas de chocolate artesanal" class="gallery-img" width="600" height="800" loading="lazy" decoding="async">
                 </div>
                 <div class="gallery-item animate-blur-stagger">
-                    <img src="imagenes/galeria/img-12.webp" alt="Cafe interior with pastries" class="gallery-img" loading="lazy" decoding="async">
+                    <img src="imagenes/galeria/img-7.webp" alt="Bombones y chocolates surtidos" class="gallery-img" width="600" height="450" loading="lazy" decoding="async"> 
                 </div>
                 <div class="gallery-item animate-blur-stagger">
-                    <img src="imagenes/galeria/img-13.webp" alt="Cafe interior with pastries" class="gallery-img" loading="lazy" decoding="async">
+                    <img src="imagenes/galeria/img-8.webp" alt="Interior del café con repostería" class="gallery-img" width="600" height="800" loading="lazy" decoding="async">
                 </div>
                 <div class="gallery-item animate-blur-stagger">
-                    <img src="imagenes/galeria/img-14.webp" alt="Cafe interior with pastries" class="gallery-img" loading="lazy" decoding="async">
+                    <img src="imagenes/galeria/img-9.webp" alt="Ambiente acogedor del café" class="gallery-img" width="600" height="600" loading="lazy" decoding="async">
                 </div>
                 <div class="gallery-item animate-blur-stagger">
-                    <img src="imagenes/galeria/img-15.webp" alt="Cafe interior with pastries" class="gallery-img" loading="lazy" decoding="async">
+                    <img src="imagenes/galeria/img-10.webp" alt="Mesa con productos de chocolatería" class="gallery-img" width="600" height="450" loading="lazy" decoding="async">
+                </div>
+            </div>
+
+            <div class="gallery-column">
+                <div class="gallery-item animate-blur-stagger">
+                    <img src="imagenes/galeria/img-11.webp" alt="Detalle de postres y chocolates" class="gallery-img" width="600" height="800" loading="lazy" decoding="async">
                 </div>
                 <div class="gallery-item animate-blur-stagger">
-                    <img src="imagenes/galeria/img-16.webp" alt="Cafe interior with pastries" class="gallery-img" loading="lazy" decoding="async">
+                    <img src="imagenes/galeria/img-12.webp" alt="Presentación de productos gourmet" class="gallery-img" width="600" height="600" loading="lazy" decoding="async">
+                </div>
+                <div class="gallery-item animate-blur-stagger">
+                    <img src="imagenes/galeria/img-13.webp" alt="Ambiente interior de la chocolatería" class="gallery-img" width="600" height="450" loading="lazy" decoding="async">
+                </div>
+                <div class="gallery-item animate-blur-stagger">
+                    <img src="imagenes/galeria/img-14.webp" alt="Vitrina con productos artesanales" class="gallery-img" width="600" height="800" loading="lazy" decoding="async">
+                </div>
+                <div class="gallery-item animate-blur-stagger">
+                    <img src="imagenes/galeria/img-15.webp" alt="Espacio del café con clientes" class="gallery-img" width="600" height="450" loading="lazy" decoding="async">
+                </div>
+                <div class="gallery-item animate-blur-stagger">
+                    <img src="imagenes/galeria/img-16.webp" alt="Muestra de chocolates y repostería" class="gallery-img" width="600" height="600" loading="lazy" decoding="async">
                 </div>
             </div>
         </div>
@@ -464,9 +496,23 @@
         
       <div class="maiten-visual animate-slide-left">
           <div class="maiten-main-img-wrapper">
-              <img src="imagenes/img-local.webp" alt="Local Maitén" class="maiten-img-principal" decoding="async">
+              <img 
+                  src="imagenes/img-local.webp" 
+                  alt="Interior del local Maitén Chocolates" 
+                  class="maiten-img-principal" 
+                  width="800" 
+                  height="600"
+                  decoding="async"
+              >
               <div class="maiten-floating-img">
-                  <img src="imagenes/img-historia.webp" alt="Preparación manual" loading="lazy" decoding="async">
+                  <img 
+                      src="imagenes/img-historia.webp" 
+                      alt="Proceso artesanal de elaboración de chocolates" 
+                      width="500" 
+                      height="400"
+                      loading="lazy" 
+                      decoding="async"
+                  >
               </div>
           </div>
       </div>
@@ -684,7 +730,15 @@
   <div class="maiten_footer_inner">
     <div class="maiten_col maiten_col_left">
       <div class="maiten_logo_row">
-        <img class="maiten_logo_img" src="imagenes/logo-sinfondo.webp" alt="Maitén Chocolates" loading="lazy" decoding="async">
+          <img 
+              class="maiten_logo_img" 
+              src="imagenes/logo-sinfondo.webp" 
+              alt="Logo Maitén Chocolates" 
+              width="200" 
+              height="200"
+              loading="lazy" 
+              decoding="async"
+          >
       </div>
 
       <p class="maiten_tagline">Hecho a mano · Ingredientes seleccionados</p>
