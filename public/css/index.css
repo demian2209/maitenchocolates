@@ -319,40 +319,41 @@ p.lead {
 /* Laptops pequeñas (900px - 1023px) - Para HP 245 G7 y similares */
 @media (min-width: 900px) and (max-width: 1023px) {
   .hero {
-    min-height: auto;
+    min-height: 100vh;
   }
   
   .hero-inner {
-    padding: 40px 30px 50px;
-    margin-top: -50px;
+    padding: 45px 30px 55px;
+    margin-top: -65px;
   }
   
   .hero-logo {
-    width: 150px !important;
-    margin-bottom: 20px;
-    top: -8px;
+    width: 165px !important;
+    margin-bottom: 22px;
+    top: -10px;
   }
   
   .badge {
     font-size: 12px;
     padding: 7px 18px;
-    margin-bottom: 14px;
+    margin-bottom: 15px;
   }
   
   h1 {
-    font-size: 46px;
-    margin-bottom: 12px;
-    line-height: 1;
+    font-size: 52px;
+    margin-bottom: 13px;
+    line-height: 0.98;
   }
   
   h1 span {
-    margin-bottom: 14px;
+    margin-bottom: 16px;
   }
   
   p.lead {
     font-size: 16px;
     max-width: 620px;
     margin-bottom: 18px;
+    line-height: 1.4;
   }
   
   .btn {
@@ -362,12 +363,12 @@ p.lead {
   }
   
   .cta {
-    gap: 14px;
+    gap: 13px;
     margin-top: 16px;
   }
   
   .below-hero {
-    height: 45px;
+    height: 50px;
   }
 }
 
@@ -538,54 +539,55 @@ p.lead {
 /* Pantallas con altura muy pequeña (laptops compactas como HP 245 G7) */
 @media (max-height: 700px) and (min-width: 768px) {
   .hero {
-    min-height: auto;
+    min-height: 100vh;
   }
   
   .hero-inner {
-    padding: 35px 25px 45px;
-    margin-top: -40px;
+    padding: 40px 25px 50px;
+    margin-top: -55px;
   }
   
   .hero-logo {
-    width: 140px !important;
-    margin-bottom: 18px;
-    top: -5px;
+    width: 155px !important;
+    margin-bottom: 20px;
+    top: -8px;
   }
   
   .badge {
     font-size: 12px;
     padding: 7px 18px;
-    margin-bottom: 14px;
+    margin-bottom: 15px;
   }
   
   h1 {
-    font-size: 42px !important;
-    line-height: 1;
-    margin-bottom: 12px;
+    font-size: 50px !important;
+    line-height: 0.98;
+    margin-bottom: 13px;
   }
   
   h1 span {
-    margin-bottom: 12px;
+    margin-bottom: 15px;
   }
   
   p.lead {
-    font-size: 15px !important;
-    margin-bottom: 16px;
+    font-size: 16px !important;
+    margin-bottom: 17px;
+    line-height: 1.4;
   }
   
   .btn {
-    padding: 10px 22px;
-    font-size: 13px;
-    min-width: 125px;
+    padding: 11px 22px;
+    font-size: 14px;
+    min-width: 128px;
   }
   
   .cta {
-    gap: 12px;
-    margin-top: 14px;
+    gap: 13px;
+    margin-top: 15px;
   }
   
   .below-hero {
-    height: 40px;
+    height: 48px;
   }
 }
 
