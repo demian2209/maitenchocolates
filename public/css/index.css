@@ -192,183 +192,183 @@ p.lead {
 /* Móviles pequeños (320px - 374px) */
 @media (max-width: 374px) {
   .hero-inner {
-    padding: 40px 16px 60px;
-    margin-top: -60px;
+    padding: 40px 16px 60px !important;
+    margin-top: -60px !important;
   }
   
   .hero-logo {
     width: 140px !important;
-    margin-bottom: 24px;
-    top: -10px;
+    margin-bottom: 24px !important;
+    top: -10px !important;
   }
   
   .badge {
-    font-size: 12px;
-    padding: 7px 16px;
+    font-size: 12px !important;
+    padding: 7px 16px !important;
   }
   
   h1 span {
-    margin-bottom: 16px;
+    margin-bottom: 16px !important;
   }
   
   .btn {
-    padding: 11px 20px;
-    min-width: 120px;
-    font-size: 14px;
+    padding: 11px 20px !important;
+    min-width: 120px !important;
+    font-size: 14px !important;
   }
   
   .cta {
-    gap: 12px;
+    gap: 12px !important;
   }
 }
 
 /* Móviles estándar (375px - 479px) */
 @media (min-width: 375px) and (max-width: 479px) {
   .hero-inner {
-    padding: 50px 18px 70px;
-    margin-top: -70px;
+    padding: 50px 18px 70px !important;
+    margin-top: -70px !important;
   }
   
   .hero-logo {
     width: 160px !important;
-    margin-bottom: 28px;
-    top: -12px;
+    margin-bottom: 28px !important;
+    top: -12px !important;
   }
   
   .badge {
-    font-size: 13px;
+    font-size: 13px !important;
   }
   
   h1 span {
-    margin-bottom: 18px;
+    margin-bottom: 18px !important;
   }
 }
 
 /* Móviles grandes / Phablets (480px - 767px) */
 @media (min-width: 480px) and (max-width: 767px) {
   .hero-inner {
-    padding: 56px 24px 80px;
-    margin-top: -75px;
+    padding: 56px 24px 80px !important;
+    margin-top: -75px !important;
   }
   
   .hero-logo {
     width: 190px !important;
-    margin-bottom: 32px;
-    top: -15px;
+    margin-bottom: 32px !important;
+    top: -15px !important;
   }
   
   .badge {
-    font-size: 14px;
-    padding: 9px 22px;
+    font-size: 14px !important;
+    padding: 9px 22px !important;
   }
   
   h1 span {
-    margin-bottom: 20px;
+    margin-bottom: 20px !important;
   }
   
   .btn {
-    padding: 12px 26px;
-    min-width: 140px;
+    padding: 12px 26px !important;
+    min-width: 140px !important;
   }
 }
 
 /* Tablets portrait (768px - 899px) */
 @media (min-width: 768px) and (max-width: 899px) {
   .hero-inner {
-    padding: 50px 28px 70px;
-    margin-top: -70px;
+    padding: 50px 28px 70px !important;
+    margin-top: -70px !important;
   }
   
   .hero-logo {
     width: 170px !important;
-    margin-bottom: 28px;
-    top: -12px;
+    margin-bottom: 28px !important;
+    top: -12px !important;
   }
   
   .badge {
-    font-size: 13px;
-    padding: 8px 20px;
+    font-size: 13px !important;
+    padding: 8px 20px !important;
   }
   
   h1 {
-    font-size: 52px;
-    margin-bottom: 14px;
+    font-size: 52px !important;
+    margin-bottom: 14px !important;
   }
   
   h1 span {
-    margin-bottom: 18px;
+    margin-bottom: 18px !important;
   }
   
   p.lead {
-    font-size: 17px;
-    max-width: 600px;
+    font-size: 17px !important;
+    max-width: 600px !important;
   }
   
   .btn {
-    padding: 12px 24px;
-    min-width: 135px;
-    font-size: 14px;
+    padding: 12px 24px !important;
+    min-width: 135px !important;
+    font-size: 14px !important;
   }
   
   .cta {
-    gap: 14px;
-    margin-top: 18px;
+    gap: 14px !important;
+    margin-top: 18px !important;
   }
 }
 
-/* Laptops pequeñas (900px - 1023px) - Para HP 245 G7 y similares */
-@media (min-width: 900px) and (max-width: 1023px) {
+/* 🎯 CRÍTICO: HP 245 G7 y laptops pequeñas (900px - 1023px) */
+@media screen and (min-width: 900px) and (max-width: 1023px) {
   .hero {
-    min-height: 100vh;
+    min-height: 100vh !important;
   }
   
   .hero-inner {
-    padding: 35px 30px 45px;
-    margin-top: -50px;
+    padding: 25px 30px 35px !important;
+    margin-top: -40px !important;
   }
   
   .hero-logo {
-    width: 180px !important;
-    margin-bottom: 24px;
-    top: -12px;
+    width: 170px !important;
+    margin-bottom: 18px !important;
+    top: -8px !important;
   }
   
   .badge {
-    font-size: 13px;
-    padding: 8px 20px;
-    margin-bottom: 16px;
+    font-size: 13px !important;
+    padding: 7px 18px !important;
+    margin-bottom: 12px !important;
   }
   
   h1 {
-    font-size: 58px;
-    margin-bottom: 14px;
-    line-height: 0.95;
+    font-size: 54px !important;
+    margin-bottom: 10px !important;
+    line-height: 0.95 !important;
   }
   
   h1 span {
-    margin-bottom: 20px;
+    margin-bottom: 14px !important;
   }
   
   p.lead {
-    font-size: 17px;
-    max-width: 650px;
-    margin-bottom: 20px;
-    line-height: 1.5;
+    font-size: 16px !important;
+    max-width: 650px !important;
+    margin-bottom: 16px !important;
+    line-height: 1.45 !important;
   }
   
   .btn {
-    padding: 12px 24px;
-    min-width: 130px;
-    font-size: 15px;
+    padding: 11px 24px !important;
+    min-width: 130px !important;
+    font-size: 14px !important;
   }
   
   .cta {
-    gap: 14px;
-    margin-top: 18px;
+    gap: 13px !important;
+    margin-top: 14px !important;
   }
   
   .below-hero {
-    height: 50px;
+    height: 45px !important;
   }
 }
 
@@ -536,116 +536,125 @@ p.lead {
   }
 }
 
-/* Pantallas con altura muy pequeña (laptops compactas como HP 245 G7) */
-@media (max-height: 700px) and (min-width: 768px) {
+/* 🎯 ALTURA PEQUEÑA - Para laptops como HP 245 G7 (altura < 700px) */
+@media screen and (max-height: 700px) and (min-width: 768px) {
   .hero {
-    min-height: 100vh;
+    min-height: 100vh !important;
   }
   
   .hero-inner {
-    padding: 30px 25px 40px;
-    margin-top: -45px;
+    padding: 22px 25px 32px !important;
+    margin-top: -35px !important;
   }
   
   .hero-logo {
-    width: 175px !important;
-    margin-bottom: 22px;
-    top: -10px;
+    width: 165px !important;
+    margin-bottom: 16px !important;
+    top: -6px !important;
   }
   
   .badge {
-    font-size: 13px;
-    padding: 8px 20px;
-    margin-bottom: 15px;
+    font-size: 12px !important;
+    padding: 6px 16px !important;
+    margin-bottom: 11px !important;
   }
   
   h1 {
-    font-size: 56px !important;
-    line-height: 0.95;
-    margin-bottom: 14px;
+    font-size: 52px !important;
+    line-height: 0.95 !important;
+    margin-bottom: 10px !important;
   }
   
   h1 span {
-    margin-bottom: 18px;
+    margin-bottom: 12px !important;
   }
   
   p.lead {
-    font-size: 17px !important;
-    margin-bottom: 18px;
-    line-height: 1.5;
+    font-size: 16px !important;
+    margin-bottom: 14px !important;
+    line-height: 1.4 !important;
   }
   
   .btn {
-    padding: 12px 24px;
-    font-size: 15px;
-    min-width: 130px;
+    padding: 10px 22px !important;
+    font-size: 14px !important;
+    min-width: 125px !important;
   }
   
   .cta {
-    gap: 14px;
-    margin-top: 17px;
+    gap: 12px !important;
+    margin-top: 13px !important;
   }
   
   .below-hero {
-    height: 48px;
+    height: 42px !important;
   }
 }
 
-/* Orientación landscape en móviles y laptops pequeñas */
-@media (max-height: 650px) and (orientation: landscape) {
+/* Orientación landscape en móviles */
+@media (max-height: 650px) and (orientation: landscape) and (max-width: 767px) {
   .hero {
-    min-height: auto;
+    min-height: auto !important;
   }
   
   .hero-inner {
-    padding: 35px 20px 45px;
-    margin-top: -35px;
+    padding: 35px 20px 45px !important;
+    margin-top: -35px !important;
   }
   
   .hero-logo {
     width: 140px !important;
-    margin-bottom: 20px;
-    top: -8px;
+    margin-bottom: 20px !important;
+    top: -8px !important;
   }
   
   .badge {
-    font-size: 12px;
-    padding: 7px 18px;
-    margin-bottom: 16px;
+    font-size: 12px !important;
+    padding: 7px 18px !important;
+    margin-bottom: 16px !important;
   }
   
   h1 {
     font-size: 38px !important;
-    line-height: 1.05;
-    margin-bottom: 12px;
+    line-height: 1.05 !important;
+    margin-bottom: 12px !important;
   }
   
   h1 span {
-    margin-bottom: 14px;
+    margin-bottom: 14px !important;
   }
   
   p.lead {
-    font-size: 15px;
-    margin-bottom: 18px;
+    font-size: 15px !important;
+    margin-bottom: 18px !important;
   }
   
   .btn {
-    padding: 10px 20px;
-    font-size: 13px;
-    min-width: 120px;
+    padding: 10px 20px !important;
+    font-size: 13px !important;
+    min-width: 120px !important;
   }
   
   .cta {
-    gap: 12px;
-    margin-top: 16px;
+    gap: 12px !important;
+    margin-top: 16px !important;
   }
   
   .below-hero {
-    height: 45px;
+    height: 45px !important;
   }
 }
 
 /* CIERRE HERO */
+
+
+
+
+
+
+
+
+
 
 
 
