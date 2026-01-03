@@ -477,48 +477,38 @@ p.lead {
 /* Laptops grandes (1366px - 1599px) */
 @media (min-width: 1366px) and (max-width: 1599px) {
   .hero-inner {
-    padding: 70px 58px 115px;
-    margin-top: -95px;
+    padding: 72px 56px 120px;
+    margin-top: -100px;
+    max-width: 1180px; /* Tamaño original */
   }
-
+  
   .hero-logo {
-    width: 220px !important;
-    top: -28px;
-    margin-bottom: 38px;
+    width: 230px !important; /* Tamaño original */
+    top: -30px;
   }
-
-  .badge {
-    font-size: 14px;
-    padding: 10px 24px;
-  }
-
+  
   h1 {
-    font-size: 88px;
-    margin-bottom: 17px;
+    font-size: 96px; /* Tamaño original */
   }
-
+  
   h1 span {
-    margin-bottom: 28px;
+    margin-bottom: 30px;
   }
-
+  
   p.lead {
-    font-size: 20px;
-    max-width: 700px;
+    font-size: 21px; /* Tamaño original */
+    max-width: 680px; /* Tamaño original */
   }
-
+  
   .btn {
-    padding: 14px 32px;
-    min-width: 145px;
+    padding: 14px 30px; /* Tamaño original */
+    min-width: 140px; /* Tamaño original */
     font-size: 15px;
   }
 
   .cta {
-    gap: 17px;
-    margin-top: 21px;
-  }
-
-  .below-hero {
-    height: 65px;
+    gap: 18px;
+    margin-top: 22px;
   }
 }
 
