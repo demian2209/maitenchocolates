@@ -469,6 +469,62 @@ p.lead {
   }
 }
 
+
+
+
+
+
+/* Laptops grandes (1366px - 1599px) */
+@media (min-width: 1366px) and (max-width: 1599px) {
+  .hero-inner {
+    padding: 70px 58px 115px;
+    margin-top: -95px;
+  }
+
+  .hero-logo {
+    width: 220px !important;
+    top: -28px;
+    margin-bottom: 38px;
+  }
+
+  .badge {
+    font-size: 14px;
+    padding: 10px 24px;
+  }
+
+  h1 {
+    font-size: 88px;
+    margin-bottom: 17px;
+  }
+
+  h1 span {
+    margin-bottom: 28px;
+  }
+
+  p.lead {
+    font-size: 20px;
+    max-width: 700px;
+  }
+
+  .btn {
+    padding: 14px 32px;
+    min-width: 145px;
+    font-size: 15px;
+  }
+
+  .cta {
+    gap: 17px;
+    margin-top: 21px;
+  }
+
+  .below-hero {
+    height: 65px;
+  }
+}
+
+
+
+
 /* CIERRE HERO */
 
 
@@ -849,6 +905,39 @@ p.lead {
     transform: scale(0.9);
   }
 }
+
+
+
+
+
+
+
+/* Laptops grandes (1366px - 1599px) */
+@media (min-width: 1366px) and (max-width: 1599px) {
+  .whatsapp-float-container {
+    bottom: 32px;
+    right: 32px;
+    gap: 15px;
+  }
+
+  .whatsapp-button {
+    width: 67px;
+    height: 67px;
+  }
+
+  .whatsapp-icon {
+    width: 39px;
+    height: 39px;
+  }
+
+  .whatsapp-tooltip {
+    font-size: 15px;
+    padding: 12px 20px;
+    border-radius: 25px;
+  }
+}
+
+    /*  CIERRE BOTON WSP */
 
 
 
@@ -1421,6 +1510,74 @@ p.lead {
     }
 }
 
+
+
+
+
+
+/* Laptops grandes (1366px - 1599px) */
+@media (min-width: 1366px) and (max-width: 1599px) {
+  .pastry-menu-container {
+    padding: 48px 55px;
+  }
+
+  .pastry-title {
+    font-size: 2.8rem;
+  }
+
+  .pastry-subtitle {
+    font-size: 1.25rem;
+  }
+
+  .pastry-filters {
+    gap: 14px;
+    margin-top: 48px;
+    margin-bottom: 48px;
+  }
+
+  .filter-btn {
+    padding: 10px 23px;
+    font-size: 0.98rem;
+  }
+
+  .products-grid {
+    grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
+    gap: 31px;
+  }
+
+  .card-image-wrapper {
+    height: 310px;
+  }
+
+  .card-content {
+    padding: 25px;
+  }
+
+  .product-name {
+    font-size: 1.48rem;
+  }
+
+  .product-desc {
+    font-size: 0.88rem;
+  }
+
+  .product-price {
+    font-size: 1.48rem;
+  }
+
+  .menu-footer {
+    margin-top: 58px;
+  }
+
+  .btn-full-menu {
+    padding: 16px 44px;
+    font-size: 1.18rem;
+  }
+}
+
+
+
+
 /* CIERRE PRODUCTOS DESTACADOS  */
 
 
@@ -1979,6 +2136,83 @@ p.lead {
   .maiten-feature-title {
     font-size: 18px;
     margin-bottom: 10px;
+  }
+
+  .maiten-feature-text {
+    font-size: 14px;
+  }
+}
+
+
+
+
+
+
+/* Laptops grandes (1366px - 1599px) */
+@media (min-width: 1366px) and (max-width: 1599px) {
+  .gallery-custom-section {
+    padding: 95px 55px;
+  }
+
+  .gallery-container-wrapper {
+    max-width: 1450px;
+  }
+
+  .gallery-main-title {
+    font-size: 3.3rem;
+    margin-bottom: 57px;
+  }
+
+  .gallery-masonry-grid {
+    gap: 29px;
+  }
+
+  .gallery-column {
+    gap: 29px;
+  }
+
+  .gallery-item {
+    border-radius: 23px;
+  }
+
+  /* Maiten Section */
+  .maiten-container {
+    max-width: 1250px;
+    padding: 78px 70px;
+    gap: 68px;
+  }
+
+  .maiten-overlay-img-wrapper {
+    width: 53%;
+  }
+
+  .maiten-subtitle {
+    font-size: 14px;
+  }
+
+  .maiten-title {
+    font-size: 46px;
+    margin: 15px 0 28px 0;
+  }
+
+  .maiten-description p {
+    font-size: 16px;
+    margin-bottom: 19px;
+  }
+
+  .maiten-features {
+    gap: 38px;
+    margin-top: 38px;
+  }
+
+  .maiten-icon {
+    font-size: 23px;
+    margin-bottom: 14px;
+  }
+
+  .maiten-feature-title {
+    font-size: 17px;
+    margin-bottom: 9px;
   }
 
   .maiten-feature-text {
@@ -2553,6 +2787,77 @@ p.lead {
     .maiten-btn-contact {
         padding: 15px 30px; /* Área táctil más grande */
     }
+}
+
+
+
+
+
+
+
+
+/* Laptops grandes (1366px - 1599px) */
+@media (min-width: 1366px) and (max-width: 1599px) {
+  .maiten-section {
+    padding: 73px 48px;
+  }
+
+  .maiten-container {
+    gap: 68px;
+  }
+
+  .maiten-img-principal {
+    border-radius: 19px;
+  }
+
+  .maiten-floating-img {
+    width: 255px;
+    height: 178px;
+  }
+
+  .maiten-upper-title {
+    font-size: 13px;
+  }
+
+  .maiten-main-title {
+    font-size: 2.85rem;
+    margin-bottom: 28px;
+  }
+
+  .maiten-paragraph {
+    font-size: 16px;
+    margin-bottom: 24px;
+  }
+
+  .maiten-features-grid {
+    gap: 10px 38px;
+    margin-top: 47px;
+    margin-bottom: 47px;
+  }
+
+  .maiten-feature {
+    padding: 19px;
+  }
+
+  .maiten-icon {
+    width: 24px;
+    height: 24px;
+    margin-bottom: 14px;
+  }
+
+  .maiten-feature-title {
+    font-size: 16px;
+    margin-bottom: 9px;
+  }
+
+  .maiten-feature-desc {
+    font-size: 14px;
+  }
+
+  .maiten-btn-contact {
+    padding: 15px 29px;
+    font-size: 15px;
+  }
 }
 
 /* CIERRE NUESTRA HISTORIA */
@@ -3190,6 +3495,79 @@ p.lead {
   }
 }
 
+
+
+
+
+
+/* Laptops grandes (1366px - 1599px) */
+@media (min-width: 1366px) and (max-width: 1599px) {
+  .maiten_testimonials_container_x7a2 {
+    padding: 58px 55px;
+  }
+
+  .maiten_title_91b {
+    font-size: 2.65rem;
+    margin-bottom: 37px;
+  }
+
+  .maiten_cards_wrap_3kz {
+    gap: 27px;
+  }
+
+  .maiten_card_item_v01,
+  .maiten_card_item_v02,
+  .maiten_card_item_v03 {
+    padding: 27px 27px 20px 27px;
+    min-height: 228px;
+    border-radius: 17px;
+  }
+
+  .maiten_quote_icon_kq {
+    font-size: 97px;
+  }
+
+  .maiten_card_text_tm {
+    font-size: 14px;
+    margin: 8px 0 17px 0;
+  }
+
+  .maiten_author_name_21 {
+    font-size: 15px;
+  }
+
+  .maiten_author_role_33 {
+    font-size: 13px;
+  }
+
+  .maiten_controls_7m {
+    margin-top: 31px;
+    gap: 17px;
+  }
+
+  .maiten_control_btn_prev_4a,
+  .maiten_control_btn_next_4b {
+    width: 47px;
+    height: 47px;
+    font-size: 18px;
+  }
+
+  .maiten_indicator_dot_active_6c {
+    width: 25px;
+    height: 8px;
+  }
+
+  .maiten_social_btn {
+    width: 39px;
+    height: 39px;
+  }
+
+  .maiten_star_filled_k9,
+  .maiten_star_empty_k9 {
+    font-size: 18px;
+  }
+}
+
 /* CIERRE TESTIMONIOS */
 
 
@@ -3821,6 +4199,87 @@ p.lead {
   .contacto_maiten_boton_enviar,
   .contacto_maiten_boton_whatsapp {
     padding: 17px; /* Área táctil más grande */
+  }
+}
+
+
+
+
+
+/* Laptops grandes (1366px - 1599px) */
+@media (min-width: 1366px) and (max-width: 1599px) {
+  .contacto_maiten_contenedor_general {
+    gap: 130px;
+    padding: 58px 52px;
+    margin-top: 48px;
+  }
+
+  .contacto_maiten_titulo {
+    font-size: 2.58rem;
+  }
+
+  .contacto_maiten_subtitulo {
+    font-size: 16px;
+    margin-bottom: 37px;
+  }
+
+  .contacto_maiten_grupo {
+    margin-bottom: 21px;
+  }
+
+  .contacto_maiten_label {
+    font-size: 14px;
+  }
+
+  .contacto_maiten_input,
+  .contacto_maiten_textarea {
+    padding: 14px;
+    font-size: 14px;
+  }
+
+  .contacto_maiten_textarea {
+    min-height: 118px;
+  }
+
+  .contacto_maiten_boton_enviar {
+    padding: 16px;
+    font-size: 16px;
+  }
+
+  .contacto_maiten_info_item p {
+    font-size: 14px;
+  }
+
+  .contacto_maiten_info_icono {
+    font-size: 20px;
+  }
+
+  .contacto_maiten_mapa iframe {
+    height: 218px;
+  }
+
+  .contacto_maiten_boton_whatsapp {
+    padding: 17px;
+    font-size: 16px;
+  }
+
+  .custom-alert {
+    padding: 38px;
+  }
+
+  .alert-icon {
+    width: 78px;
+    height: 78px;
+    font-size: 39px;
+  }
+
+  .alert-title {
+    font-size: 23px;
+  }
+
+  .alert-message {
+    font-size: 16px;
+    margin-bottom: 24px;
   }
 }
 
