@@ -40,7 +40,7 @@
 /* HERO - RESPONSIVE DESIGN */
 .hero {
   min-height: 100vh;
-  min-height: 97svh; /* Para móviles modernos */
+  min-height: 97svh;
   position: relative;
   display: flex;
   align-items: center;
@@ -57,6 +57,7 @@
   object-fit: cover;
   z-index: 0;
 }
+
 /* Dark overlay para legibilidad */
 .hero::before {
   content: "";
@@ -109,7 +110,7 @@
 h1 {
   font-family: 'Playfair Display', Georgia, serif;
   font-weight: 700;
-  font-size: clamp(36px, 8vw, 96px); /* Escala fluida */
+  font-size: clamp(36px, 8vw, 96px);
   line-height: 0.95;
   margin: 0 0 16px;
   color: var(--muted-white);
@@ -124,7 +125,7 @@ h1 span {
 p.lead {
   margin: 0 auto 24px;
   color: rgba(255, 255, 255, 0.9);
-  font-size: clamp(15px, 3.5vw, 21px); /* Escala fluida */
+  font-size: clamp(15px, 3.5vw, 21px);
   max-width: 680px;
   line-height: 1.5;
   padding: 0 10px;
@@ -347,8 +348,8 @@ p.lead {
   }
 }
 
-/* Laptops estándar (1280px - 1439px) */
-@media (min-width: 1280px) and (max-width: 1439px) {
+/* Laptops estándar (1280px - 1365px) */
+@media (min-width: 1280px) and (max-width: 1365px) {
   .hero-inner {
     padding: 70px 48px 110px;
     margin-top: -95px;
@@ -369,8 +370,56 @@ p.lead {
   }
 }
 
-/* Pantallas grandes (1440px - 1919px) */
-@media (min-width: 1440px) and (max-width: 1919px) {
+/* 👇 LAPTOPS GRANDES (1366px - 1599px) - AHORA EN SU LUGAR CORRECTO */
+@media (min-width: 1366px) and (max-width: 1599px) {
+  .hero-inner {
+    padding: 72px 65px 120px;
+    margin-top: -100px;
+  }
+
+  .hero-logo {
+    width: 230px !important;
+    top: -30px;
+    margin-bottom: 40px;
+  }
+
+  .badge {
+    font-size: 14px;
+    padding: 10px 25px;
+  }
+
+  h1 {
+    font-size: 92px;
+    margin-bottom: 18px;
+  }
+
+  h1 span {
+    margin-bottom: 30px;
+  }
+
+  p.lead {
+    font-size: 21px;
+    max-width: 680px;
+  }
+
+  .btn {
+    padding: 14px 30px;
+    min-width: 140px;
+    font-size: 15px;
+  }
+
+  .cta {
+    gap: 18px;
+    margin-top: 22px;
+  }
+
+  .below-hero {
+    height: 70px;
+  }
+}
+
+/* Pantallas grandes (1600px - 1919px) */
+@media (min-width: 1600px) and (max-width: 1919px) {
   .hero-inner {
     padding: 72px 56px 120px;
     margin-top: -100px;
@@ -395,16 +444,16 @@ p.lead {
   .hero-inner {
     padding: 72px 56px 120px;
     margin-top: -100px;
-    max-width: 1180px; /* Tamaño original */
+    max-width: 1180px;
   }
   
   .hero-logo {
-    width: 230px !important; /* Tamaño original */
+    width: 230px !important;
     top: -30px;
   }
   
   h1 {
-    font-size: 96px; /* Tamaño original */
+    font-size: 96px;
   }
   
   h1 span {
@@ -412,13 +461,13 @@ p.lead {
   }
   
   p.lead {
-    font-size: 21px; /* Tamaño original */
-    max-width: 680px; /* Tamaño original */
+    font-size: 21px;
+    max-width: 680px;
   }
   
   .btn {
-    padding: 14px 30px; /* Tamaño original */
-    min-width: 140px; /* Tamaño original */
+    padding: 14px 30px;
+    min-width: 140px;
     font-size: 15px;
   }
 
@@ -468,61 +517,6 @@ p.lead {
     height: 40px;
   }
 }
-
-
-
-
-
-
-/* Laptops grandes (1366px - 1599px) */
-@media (min-width: 1366px) and (max-width: 1599px) {
-  .hero-inner {
-    padding: 72px 65px 120px;
-    margin-top: -100px;
-  }
-
-  .hero-logo {
-    width: 230px !important;
-    top: -30px;
-    margin-bottom: 40px;
-  }
-
-  .badge {
-    font-size: 14px;
-    padding: 10px 25px;
-  }
-
-  h1 {
-    font-size: 92px;
-    margin-bottom: 18px;
-  }
-
-  h1 span {
-    margin-bottom: 30px;
-  }
-
-  p.lead {
-    font-size: 21px;
-    max-width: 680px;
-  }
-
-  .btn {
-    padding: 14px 30px;
-    min-width: 140px;
-    font-size: 15px;
-  }
-
-  .cta {
-    gap: 18px;
-    margin-top: 22px;
-  }
-
-  .below-hero {
-    height: 70px;
-  }
-}
-
-
 
 /* CIERRE HERO */
 
