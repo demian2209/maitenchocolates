@@ -477,32 +477,38 @@ p.lead {
 /* Laptops grandes (1366px - 1599px) */
 @media (min-width: 1366px) and (max-width: 1599px) {
   .hero-inner {
-    padding: 72px 56px 120px;
+    padding: 72px 65px 120px;
     margin-top: -100px;
-    max-width: 1180px; /* Tamaño original */
   }
-  
+
   .hero-logo {
-    width: 230px !important; /* Tamaño original */
+    width: 230px !important;
     top: -30px;
+    margin-bottom: 40px;
   }
-  
+
+  .badge {
+    font-size: 14px;
+    padding: 10px 25px;
+  }
+
   h1 {
-    font-size: 96px; /* Tamaño original */
+    font-size: 92px;
+    margin-bottom: 18px;
   }
-  
+
   h1 span {
     margin-bottom: 30px;
   }
-  
+
   p.lead {
-    font-size: 21px; /* Tamaño original */
-    max-width: 680px; /* Tamaño original */
+    font-size: 21px;
+    max-width: 680px;
   }
-  
+
   .btn {
-    padding: 14px 30px; /* Tamaño original */
-    min-width: 140px; /* Tamaño original */
+    padding: 14px 30px;
+    min-width: 140px;
     font-size: 15px;
   }
 
@@ -510,8 +516,11 @@ p.lead {
     gap: 18px;
     margin-top: 22px;
   }
-}
 
+  .below-hero {
+    height: 70px;
+  }
+}
 
 
 
@@ -905,19 +914,19 @@ p.lead {
 /* Laptops grandes (1366px - 1599px) */
 @media (min-width: 1366px) and (max-width: 1599px) {
   .whatsapp-float-container {
-    bottom: 32px;
-    right: 32px;
+    bottom: 30px;
+    right: 30px;
     gap: 15px;
   }
 
   .whatsapp-button {
-    width: 67px;
-    height: 67px;
+    width: 65px;
+    height: 65px;
   }
 
   .whatsapp-icon {
-    width: 39px;
-    height: 39px;
+    width: 38px;
+    height: 38px;
   }
 
   .whatsapp-tooltip {
@@ -1508,63 +1517,63 @@ p.lead {
 /* Laptops grandes (1366px - 1599px) */
 @media (min-width: 1366px) and (max-width: 1599px) {
   .pastry-menu-container {
-    padding: 48px 55px;
+    max-width: 1500px;
+    padding: 40px 20px;
   }
 
   .pastry-title {
-    font-size: 2.8rem;
+    font-size: 3rem;
   }
 
   .pastry-subtitle {
-    font-size: 1.25rem;
+    font-size: 1.3rem;
   }
 
   .pastry-filters {
-    gap: 14px;
-    margin-top: 48px;
-    margin-bottom: 48px;
+    gap: 15px;
+    margin-top: 50px;
+    margin-bottom: 50px;
   }
 
   .filter-btn {
-    padding: 10px 23px;
-    font-size: 0.98rem;
+    padding: 10px 24px;
+    font-size: 1rem;
   }
 
   .products-grid {
-    grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
-    gap: 31px;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
   }
 
   .card-image-wrapper {
-    height: 310px;
+    height: 300px;
   }
 
   .card-content {
-    padding: 25px;
+    padding: 24px;
   }
 
   .product-name {
-    font-size: 1.48rem;
+    font-size: 1.5rem;
   }
 
   .product-desc {
-    font-size: 0.88rem;
+    font-size: 0.9rem;
   }
 
   .product-price {
-    font-size: 1.48rem;
+    font-size: 1.5rem;
   }
 
   .menu-footer {
-    margin-top: 58px;
+    margin-top: 60px;
   }
 
   .btn-full-menu {
-    padding: 16px 44px;
-    font-size: 1.18rem;
+    padding: 16px 45px;
+    font-size: 1.2rem;
   }
 }
-
 
 
 
@@ -2141,39 +2150,39 @@ p.lead {
 /* Laptops grandes (1366px - 1599px) */
 @media (min-width: 1366px) and (max-width: 1599px) {
   .gallery-custom-section {
-    padding: 95px 55px;
+    padding: 100px 20px;
   }
 
   .gallery-container-wrapper {
-    max-width: 1450px;
+    max-width: 1400px;
   }
 
   .gallery-main-title {
-    font-size: 3.3rem;
-    margin-bottom: 57px;
+    font-size: 3.5rem;
+    margin-bottom: 60px;
   }
 
   .gallery-masonry-grid {
-    gap: 29px;
+    gap: 30px;
   }
 
   .gallery-column {
-    gap: 29px;
+    gap: 30px;
   }
 
   .gallery-item {
-    border-radius: 23px;
+    border-radius: 24px;
   }
 
   /* Maiten Section */
   .maiten-container {
-    max-width: 1250px;
-    padding: 78px 70px;
-    gap: 68px;
+    max-width: 1200px;
+    padding: 80px;
+    gap: 60px;
   }
 
   .maiten-overlay-img-wrapper {
-    width: 53%;
+    width: 55%;
   }
 
   .maiten-subtitle {
@@ -2181,28 +2190,28 @@ p.lead {
   }
 
   .maiten-title {
-    font-size: 46px;
-    margin: 15px 0 28px 0;
+    font-size: 48px;
+    margin: 15px 0 30px 0;
   }
 
   .maiten-description p {
     font-size: 16px;
-    margin-bottom: 19px;
+    margin-bottom: 20px;
   }
 
   .maiten-features {
-    gap: 38px;
-    margin-top: 38px;
+    gap: 40px;
+    margin-top: 40px;
   }
 
   .maiten-icon {
-    font-size: 23px;
-    margin-bottom: 14px;
+    font-size: 24px;
+    margin-bottom: 15px;
   }
 
   .maiten-feature-title {
-    font-size: 17px;
-    margin-bottom: 9px;
+    font-size: 18px;
+    margin-bottom: 10px;
   }
 
   .maiten-feature-text {
@@ -2789,55 +2798,60 @@ p.lead {
 /* Laptops grandes (1366px - 1599px) */
 @media (min-width: 1366px) and (max-width: 1599px) {
   .maiten-section {
-    padding: 73px 48px;
+    padding: 80px 20px;
   }
 
   .maiten-container {
-    gap: 68px;
+    max-width: 1500px;
+    gap: 80px;
   }
 
   .maiten-img-principal {
-    border-radius: 19px;
+    border-radius: 20px;
   }
 
   .maiten-floating-img {
-    width: 255px;
-    height: 178px;
+    width: 260px;
+    height: 180px;
+    bottom: -20px;
+    right: -20px;
+    border-radius: 10px;
   }
 
   .maiten-upper-title {
     font-size: 13px;
+    margin-bottom: 15px;
   }
 
   .maiten-main-title {
-    font-size: 2.85rem;
-    margin-bottom: 28px;
+    font-size: 48px;
+    margin-bottom: 30px;
   }
 
   .maiten-paragraph {
     font-size: 16px;
-    margin-bottom: 24px;
+    margin-bottom: 25px;
   }
 
   .maiten-features-grid {
-    gap: 10px 38px;
-    margin-top: 47px;
-    margin-bottom: 47px;
+    gap: 10px 40px;
+    margin-top: 50px;
+    margin-bottom: 50px;
   }
 
   .maiten-feature {
-    padding: 19px;
+    padding: 20px;
   }
 
   .maiten-icon {
-    width: 24px;
-    height: 24px;
-    margin-bottom: 14px;
+    width: 25px;
+    height: 25px;
+    margin-bottom: 15px;
   }
 
   .maiten-feature-title {
     font-size: 16px;
-    margin-bottom: 9px;
+    margin-bottom: 10px;
   }
 
   .maiten-feature-desc {
@@ -2845,7 +2859,7 @@ p.lead {
   }
 
   .maiten-btn-contact {
-    padding: 15px 29px;
+    padding: 15px 30px;
     font-size: 15px;
   }
 }
@@ -3493,33 +3507,36 @@ p.lead {
 /* Laptops grandes (1366px - 1599px) */
 @media (min-width: 1366px) and (max-width: 1599px) {
   .maiten_testimonials_container_x7a2 {
-    padding: 58px 55px;
+    padding: 40px 60px;
   }
 
   .maiten_title_91b {
-    font-size: 2.65rem;
-    margin-bottom: 37px;
+    font-size: 44px;
+    margin: 10px 0 34px 0;
   }
 
   .maiten_cards_wrap_3kz {
-    gap: 27px;
+    max-width: 1200px;
+    gap: 28px;
   }
 
   .maiten_card_item_v01,
   .maiten_card_item_v02,
   .maiten_card_item_v03 {
-    padding: 27px 27px 20px 27px;
-    min-height: 228px;
-    border-radius: 17px;
+    padding: 28px 28px 20px 28px;
+    min-height: 230px;
+    border-radius: 18px;
   }
 
   .maiten_quote_icon_kq {
-    font-size: 97px;
+    font-size: 100px;
+    margin-bottom: -30px;
   }
 
   .maiten_card_text_tm {
     font-size: 14px;
-    margin: 8px 0 17px 0;
+    margin: 8px 0 18px 0;
+    max-height: 110px;
   }
 
   .maiten_author_name_21 {
@@ -3531,25 +3548,25 @@ p.lead {
   }
 
   .maiten_controls_7m {
-    margin-top: 31px;
-    gap: 17px;
+    margin-top: 32px;
+    gap: 18px;
   }
 
   .maiten_control_btn_prev_4a,
   .maiten_control_btn_next_4b {
-    width: 47px;
-    height: 47px;
+    width: 48px;
+    height: 48px;
     font-size: 18px;
   }
 
   .maiten_indicator_dot_active_6c {
-    width: 25px;
+    width: 26px;
     height: 8px;
   }
 
-  .maiten_social_btn {
-    width: 39px;
-    height: 39px;
+  .maiten_indicator_dot_inactive_6d {
+    width: 8px;
+    height: 8px;
   }
 
   .maiten_star_filled_k9,
@@ -3557,7 +3574,6 @@ p.lead {
     font-size: 18px;
   }
 }
-
 /* CIERRE TESTIMONIOS */
 
 
@@ -4199,22 +4215,23 @@ p.lead {
 /* Laptops grandes (1366px - 1599px) */
 @media (min-width: 1366px) and (max-width: 1599px) {
   .contacto_maiten_contenedor_general {
-    gap: 130px;
-    padding: 58px 52px;
-    margin-top: 48px;
+    max-width: 1200px;
+    gap: 150px;
+    padding: 60px 40px;
+    margin-top: 50px;
   }
 
   .contacto_maiten_titulo {
-    font-size: 2.58rem;
+    font-size: 42px;
   }
 
   .contacto_maiten_subtitulo {
     font-size: 16px;
-    margin-bottom: 37px;
+    margin-bottom: 40px;
   }
 
   .contacto_maiten_grupo {
-    margin-bottom: 21px;
+    margin-bottom: 22px;
   }
 
   .contacto_maiten_label {
@@ -4228,10 +4245,15 @@ p.lead {
   }
 
   .contacto_maiten_textarea {
-    min-height: 118px;
+    min-height: 120px;
+  }
+
+  .contacto_maiten_contador {
+    font-size: 12px;
   }
 
   .contacto_maiten_boton_enviar {
+    margin-top: 20px;
     padding: 16px;
     font-size: 16px;
   }
@@ -4245,31 +4267,39 @@ p.lead {
   }
 
   .contacto_maiten_mapa iframe {
-    height: 218px;
+    height: 220px;
+    border-radius: 14px;
   }
 
   .contacto_maiten_boton_whatsapp {
-    padding: 17px;
+    margin-top: 20px;
+    padding: 18px;
     font-size: 16px;
   }
 
   .custom-alert {
-    padding: 38px;
+    padding: 40px;
+    border-radius: 20px;
   }
 
   .alert-icon {
-    width: 78px;
-    height: 78px;
-    font-size: 39px;
+    width: 80px;
+    height: 80px;
+    font-size: 40px;
+    margin-bottom: 20px;
   }
 
   .alert-title {
-    font-size: 23px;
+    font-size: 24px;
   }
 
   .alert-message {
     font-size: 16px;
-    margin-bottom: 24px;
+    margin-bottom: 25px;
+  }
+
+  .alert-button {
+    font-size: 16px;
   }
 }
 
