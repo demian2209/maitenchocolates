@@ -539,7 +539,7 @@ p.lead {
 /* 🎯 ALTURA PEQUEÑA - Para laptops como HP 245 G7 (altura < 700px) */
 @media screen and (max-height: 700px) and (min-width: 768px) {
   .hero {
-    min-height: 100vh !important;
+    min-height: 97vh !important;
   }
   
   .hero-inner {
@@ -548,35 +548,36 @@ p.lead {
   }
   
   .hero-logo {
-    width: 165px !important;
+    width: 200px !important;
     margin-bottom: 16px !important;
-    top: -6px !important;
+    top: -30px !important;
   }
   
   .badge {
-    font-size: 12px !important;
-    padding: 6px 16px !important;
-    margin-bottom: 11px !important;
+    font-size: 13px !important;
+    padding: 8px 26px !important;
+    margin-bottom: 15px !important;
+    font-weight: 500;
   }
   
   h1 {
-    font-size: 52px !important;
+    font-size: 80px !important;
     line-height: 0.95 !important;
     margin-bottom: 10px !important;
   }
   
   h1 span {
-    margin-bottom: 12px !important;
+    margin-bottom: 25px !important;
   }
   
   p.lead {
-    font-size: 16px !important;
+    font-size: 20px !important;
     margin-bottom: 14px !important;
     line-height: 1.4 !important;
   }
   
   .btn {
-    padding: 10px 22px !important;
+    padding: 12px 28px !important;
     font-size: 14px !important;
     min-width: 125px !important;
   }
@@ -646,7 +647,6 @@ p.lead {
 }
 
 /* CIERRE HERO */
-
 
 
 
@@ -938,6 +938,31 @@ p.lead {
   }
 }
 
+/* Laptops grandes (1366px - 1599px) */
+@media (min-width: 1366px) and (max-width: 1599px) {
+  .whatsapp-float-container {
+    bottom: 30px;
+    right: 30px;
+    gap: 15px;
+  }
+
+  .whatsapp-button {
+    width: 65px;
+    height: 65px;
+  }
+
+  .whatsapp-icon {
+    width: 38px;
+    height: 38px;
+  }
+
+  .whatsapp-tooltip {
+    font-size: 15px;
+    padding: 12px 20px;
+    border-radius: 25px;
+  }
+}
+
 /* Pantallas grandes (1440px - 1919px) */
 @media (min-width: 1440px) and (max-width: 1919px) {
   .whatsapp-float-container {
@@ -1000,6 +1025,44 @@ p.lead {
   }
 }
 
+/* 🎯 CRÍTICO: HP 245 G7 - Altura pequeña (max-height: 700px) */
+@media screen and (max-height: 700px) and (min-width: 768px) {
+  .whatsapp-float-container {
+    bottom: 25px !important;
+    right: 25px !important;
+    gap: 12px !important;
+  }
+
+  .whatsapp-button {
+    width: 60px !important;
+    height: 60px !important;
+  }
+
+  .whatsapp-icon {
+    width: 32px !important;
+    height: 32px !important;
+  }
+
+  .whatsapp-tooltip {
+    font-size: 14px !important;
+    padding: 8px 15px !important;
+    border-radius: 20px !important;
+  }
+
+  /* Pulso reducido para pantallas pequeñas */
+  @keyframes pulse {
+    0% {
+      box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
+    }
+    70% {
+      box-shadow: 0 0 0 10px rgba(37, 211, 102, 0);
+    }
+    100% {
+      box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+    }
+  }
+}
+
 /* Orientación landscape en móviles */
 @media (max-height: 600px) and (orientation: landscape) {
   .whatsapp-float-container {
@@ -1034,39 +1097,7 @@ p.lead {
   }
 }
 
-
-
-
-
-
-
-/* Laptops grandes (1366px - 1599px) */
-@media (min-width: 1366px) and (max-width: 1599px) {
-  .whatsapp-float-container {
-    bottom: 30px;
-    right: 30px;
-    gap: 15px;
-  }
-
-  .whatsapp-button {
-    width: 65px;
-    height: 65px;
-  }
-
-  .whatsapp-icon {
-    width: 38px;
-    height: 38px;
-  }
-
-  .whatsapp-tooltip {
-    font-size: 15px;
-    padding: 12px 20px;
-    border-radius: 25px;
-  }
-}
-
-    /*  CIERRE BOTON WSP */
-
+/* CIERRE BOTON WSP */
 
 
 
@@ -1098,7 +1129,7 @@ p.lead {
 
 .pastry-title {
     font-family: 'Playfair Display', serif;
-    font-size: clamp(2rem, 5vw, 3rem); /* 👈 ESTA LÍNEA controla el tamaño del título */
+    font-size: clamp(2rem, 5vw, 3rem);
     color: #4b3426; /* Marrón oscuro */
     margin: 0 0 10px 0;
 }
@@ -1155,7 +1186,6 @@ p.lead {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     gap: 30px;
-    
 }
 
 /* Tarjeta de Producto */
@@ -1233,10 +1263,6 @@ p.lead {
     margin-top: auto;
 }
 
-
-
-
-
 /* Contenedor del botón inferior */
 .menu-footer {
     display: flex;
@@ -1274,11 +1300,6 @@ p.lead {
     transform: translateY(-1px);
 }
 
-
-
-
-
-
 /* CODIGO JAVASCRIPT IMAGENES */
 
 /* Aspecto ratio para evitar saltos mientras cargan */
@@ -1300,14 +1321,7 @@ p.lead {
   transform: scale(1.05);
 }
 
-
 /* CIERRE CODIGO JAVASCRIPT IMAGENES */
-
-
-
-
-
-
 
 /* ============================================
    RESPONSIVE BREAKPOINTS
@@ -1324,7 +1338,7 @@ p.lead {
     }
 
     .pastry-title {
-        font-size: 1.6rem; /* 👈 TAMAÑO REDUCIDO para móviles pequeños (antes 1.8rem) */
+        font-size: 1.6rem;
     }
 
     .pastry-subtitle {
@@ -1381,7 +1395,7 @@ p.lead {
     }
 
     .pastry-title {
-        font-size: 2rem; /* 👈 TAMAÑO para iPhone estándar */
+        font-size: 2rem;
     }
 
     .pastry-subtitle{
@@ -1425,7 +1439,7 @@ p.lead {
     }
 
     .pastry-title {
-        font-size: 2rem; /* 👈 TAMAÑO para móviles grandes */
+        font-size: 2rem;
     }
 
     .pastry-filters {
@@ -1547,102 +1561,6 @@ p.lead {
     }
 }
 
-/* Pantallas grandes (1440px - 1919px) */
-@media (min-width: 1440px) and (max-width: 1919px) {
-    .pastry-menu-container {
-        padding: 50px 60px;
-    }
-
-    .products-grid {
-        grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
-        gap: 32px;
-    }
-
-    .card-image-wrapper {
-        height: 320px;
-    }
-
-    .card-content {
-        padding: 26px;
-    }
-}
-
-/* Pantallas extra grandes (1920px+) - TAMAÑOS ORIGINALES */
-@media (min-width: 1920px) {
-  .pastry-menu-container {
-    max-width: 1500px;
-    padding: 40px 20px;
-  }
-
-  .pastry-title {
-    font-size: 3rem; /* 👈 TAMAÑO ORIGINAL para pantallas grandes */
-  }
-
-  .pastry-subtitle {
-    font-size: 1.3rem;
-  }
-
-  .pastry-filters {
-    margin-top: 50px;
-    margin-bottom: 50px;
-  }
-
-  .filter-btn {
-    padding: 10px 24px;
-    font-size: 1rem;
-  }
-
-  .products-grid {
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: 30px;
-  }
-
-  .card-image-wrapper {
-    height: 300px;
-  }
-
-  .card-content {
-    padding: 24px;
-  }
-
-  .product-name {
-    font-size: 1.5rem;
-  }
-
-  .product-desc {
-    font-size: 0.9rem;
-  }
-
-  .product-price {
-    font-size: 1.5rem;
-  }
-
-  .menu-footer {
-    margin-top: 60px;
-  }
-
-  .btn-full-menu {
-    padding: 16px 45px;
-    font-size: 1.2rem;
-  }
-}
-
-/* Optimización para touch devices */
-@media (hover: none) and (pointer: coarse) {
-    .filter-btn {
-        padding: 11px 22px;
-    }
-
-    .btn-full-menu {
-        padding: 16px 42px;
-    }
-}
-
-
-
-
-
-
 /* Laptops grandes (1366px - 1599px) */
 @media (min-width: 1366px) and (max-width: 1599px) {
   .pastry-menu-container {
@@ -1704,9 +1622,175 @@ p.lead {
   }
 }
 
+/* Pantallas grandes (1440px - 1919px) */
+@media (min-width: 1440px) and (max-width: 1919px) {
+    .pastry-menu-container {
+        padding: 50px 60px;
+    }
 
+    .products-grid {
+        grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+        gap: 32px;
+    }
 
-/* CIERRE PRODUCTOS DESTACADOS  */
+    .card-image-wrapper {
+        height: 320px;
+    }
+
+    .card-content {
+        padding: 26px;
+    }
+}
+
+/* Pantallas extra grandes (1920px+) - TAMAÑOS ORIGINALES */
+@media (min-width: 1920px) {
+  .pastry-menu-container {
+    max-width: 1500px;
+    padding: 40px 20px;
+  }
+
+  .pastry-title {
+    font-size: 3rem;
+  }
+
+  .pastry-subtitle {
+    font-size: 1.3rem;
+  }
+
+  .pastry-filters {
+    margin-top: 50px;
+    margin-bottom: 50px;
+  }
+
+  .filter-btn {
+    padding: 10px 24px;
+    font-size: 1rem;
+  }
+
+  .products-grid {
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+  }
+
+  .card-image-wrapper {
+    height: 300px;
+  }
+
+  .card-content {
+    padding: 24px;
+  }
+
+  .product-name {
+    font-size: 1.5rem;
+  }
+
+  .product-desc {
+    font-size: 0.9rem;
+  }
+
+  .product-price {
+    font-size: 1.5rem;
+  }
+
+  .menu-footer {
+    margin-top: 60px;
+  }
+
+  .btn-full-menu {
+    padding: 16px 45px;
+    font-size: 1.2rem;
+  }
+}
+
+/* 🎯 CRÍTICO: HP 245 G7 - Altura pequeña (max-height: 700px) */
+@media screen and (max-height: 700px) and (min-width: 768px) {
+    .pastry-menu-container {
+        padding: 30px 25px !important;
+        max-width: 1200px;
+    }
+
+    .pastry-header {
+        margin-bottom: 20px !important;
+    }
+
+    .pastry-title {
+        font-size: 2.3rem !important;
+        margin-bottom: 8px !important;
+    }
+
+    .pastry-subtitle {
+        font-size: 1.1rem !important;
+    }
+
+    .pastry-filters {
+        gap: 10px !important;
+        margin-top: 25px !important;
+        margin-bottom: 25px !important;
+    }
+
+    .filter-btn {
+        padding: 8px 18px !important;
+        font-size: 0.9rem !important;
+    }
+
+    .products-grid {
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)) !important;
+        gap: 22px !important;
+    }
+
+    .card-image-wrapper {
+        height: 200px !important;
+    }
+
+    .card-content {
+        padding: 18px !important;
+    }
+
+    .product-name {
+        font-size: 1.3rem !important;
+        margin-bottom: 8px !important;
+    }
+
+    .product-desc {
+        font-size: 0.85rem !important;
+        margin-bottom: 15px !important;
+        line-height: 1.4 !important;
+    }
+
+    .product-price {
+        font-size: 1.3rem !important;
+    }
+
+    .card-badge {
+        top: 12px !important;
+        right: 12px !important;
+        padding: 3px 10px !important;
+        font-size: 0.7rem !important;
+    }
+
+    .menu-footer {
+        margin-top: 35px !important;
+        padding-bottom: 30px !important;
+    }
+
+    .btn-full-menu {
+        padding: 12px 35px !important;
+        font-size: 1.05rem !important;
+    }
+}
+
+/* Optimización para touch devices */
+@media (hover: none) and (pointer: coarse) {
+    .filter-btn {
+        padding: 11px 22px;
+    }
+
+    .btn-full-menu {
+        padding: 16px 42px;
+    }
+}
+
+/* CIERRE PRODUCTOS DESTACADOS */
 
 
 
@@ -2271,82 +2355,98 @@ p.lead {
   }
 }
 
+/* 🎯 CRÍTICO: HP 245 G7 - Altura pequeña (max-height: 700px) */
+@media screen and (max-height: 700px) and (min-width: 768px) {
+    /* GALERÍA SECTION */
+    .gallery-custom-section {
+        padding: 40px 120px !important;
+    }
 
+    .gallery-main-title {
+        font-size: 2.7rem !important;
+        margin-bottom: 25px !important;
+    }
 
+    .gallery-masonry-grid {
+        gap: 14px !important;
+    }
 
+    .gallery-column {
+        gap: 14px !important;
+    }
 
+    .gallery-item {
+        border-radius: 16px !important;
+    }
 
-/* Laptops grandes (1366px - 1599px) */
-@media (min-width: 1366px) and (max-width: 1599px) {
-  .gallery-custom-section {
-    padding: 100px 20px;
-  }
+    /* MAITEN SECTION */
+    .maiten-container {
+        grid-template-columns: 1fr 1fr !important;
+        padding: 35px 20px !important;
+        gap: 30px !important;
+    }
 
-  .gallery-container-wrapper {
-    max-width: 1400px;
-  }
+    .maiten-subtitle {
+        font-size: 11px !important;
+        margin-bottom: 8px !important;
+    }
 
-  .gallery-main-title {
-    font-size: 3.5rem;
-    margin-bottom: 60px;
-  }
+    .maiten-title {
+        font-size: 32px !important;
+        margin: 10px 0 18px 0 !important;
+        line-height: 1.2 !important;
+    }
 
-  .gallery-masonry-grid {
-    gap: 30px;
-  }
+    .maiten-description p {
+        font-size: 14px !important;
+        margin-bottom: 14px !important;
+        line-height: 1.5 !important;
+    }
 
-  .gallery-column {
-    gap: 30px;
-  }
+    .maiten-main-img {
+        border-top-left-radius: 70px !important;
+    }
 
-  .gallery-item {
-    border-radius: 24px;
-  }
+    .maiten-overlay-img-wrapper {
+        width: 48% !important;
+        bottom: -20px !important;
+        right: -15px !important;
+        border: 6px solid #ffffff !important;
+    }
 
-  /* Maiten Section */
-  .maiten-container {
-    max-width: 1200px;
-    padding: 80px;
-    gap: 60px;
-  }
+    .maiten-features {
+        gap: 20px !important;
+        margin-top: 25px !important;
+        flex-wrap: wrap !important;
+    }
 
-  .maiten-overlay-img-wrapper {
-    width: 55%;
-  }
+    .maiten-feature-item {
+        min-width: 140px !important;
+        flex: 1 1 calc(50% - 10px) !important;
+    }
 
-  .maiten-subtitle {
-    font-size: 14px;
-  }
+    .maiten-icon {
+        font-size: 20px !important;
+        margin-bottom: 10px !important;
+    }
 
-  .maiten-title {
-    font-size: 48px;
-    margin: 15px 0 30px 0;
-  }
+    .maiten-feature-title {
+        font-size: 15px !important;
+        margin-bottom: 6px !important;
+    }
 
-  .maiten-description p {
-    font-size: 16px;
-    margin-bottom: 20px;
-  }
-
-  .maiten-features {
-    gap: 40px;
-    margin-top: 40px;
-  }
-
-  .maiten-icon {
-    font-size: 24px;
-    margin-bottom: 15px;
-  }
-
-  .maiten-feature-title {
-    font-size: 18px;
-    margin-bottom: 10px;
-  }
-
-  .maiten-feature-text {
-    font-size: 14px;
-  }
+    .maiten-feature-text {
+        font-size: 12px !important;
+        line-height: 1.4 !important;
+    }
 }
+
+/* CIERRE GALERÍA RESPONSIVE */
+
+
+
+
+
 
 /* CIERRE GALERIA */
 
@@ -2829,6 +2929,75 @@ p.lead {
     }
 }
 
+/* Laptops grandes (1366px - 1599px) */
+@media (min-width: 1366px) and (max-width: 1599px) {
+  .maiten-section {
+    padding: 80px 20px;
+  }
+
+  .maiten-container {
+    max-width: 1500px;
+    gap: 80px;
+  }
+
+  .maiten-img-principal {
+    border-radius: 20px;
+  }
+
+  .maiten-floating-img {
+    width: 260px;
+    height: 180px;
+    bottom: -20px;
+    right: -20px;
+    border-radius: 10px;
+  }
+
+  .maiten-upper-title {
+    font-size: 13px;
+    margin-bottom: 15px;
+  }
+
+  .maiten-main-title {
+    font-size: 48px;
+    margin-bottom: 30px;
+  }
+
+  .maiten-paragraph {
+    font-size: 16px;
+    margin-bottom: 25px;
+  }
+
+  .maiten-features-grid {
+    gap: 10px 40px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+  }
+
+  .maiten-feature {
+    padding: 20px;
+  }
+
+  .maiten-icon {
+    width: 25px;
+    height: 25px;
+    margin-bottom: 15px;
+  }
+
+  .maiten-feature-title {
+    font-size: 16px;
+    margin-bottom: 10px;
+  }
+
+  .maiten-feature-desc {
+    font-size: 14px;
+  }
+
+  .maiten-btn-contact {
+    padding: 15px 30px;
+    font-size: 15px;
+  }
+}
+
 /* Pantallas extra grandes (1920px+) - TAMAÑOS ORIGINALES */
 @media (min-width: 1920px) {
     .maiten-section {
@@ -2902,6 +3071,84 @@ p.lead {
     }
 }
 
+/* 🎯 CRÍTICO: HP 245 G7 - Altura pequeña (max-height: 700px) */
+@media screen and (max-height: 700px) and (min-width: 768px) {
+    .maiten-section {
+        padding: 35px 20px !important;
+    }
+
+    .maiten-container {
+        grid-template-columns: 1fr 1fr !important;
+        gap: 50px !important;
+        max-width: 82% !important;
+    }
+
+    .maiten-main-img-wrapper {
+        padding-bottom: 25px !important;
+    }
+
+    .maiten-img-principal {
+        border-radius: 16px !important;
+    }
+
+    .maiten-floating-img {
+        width: 180px !important;
+        height: 120px !important;
+        bottom: -15px !important;
+        right: -15px !important;
+        border-radius: 8px !important;
+    }
+
+    .maiten-upper-title {
+        font-size: 11px !important;
+        margin-bottom: 10px !important;
+    }
+
+    .maiten-main-title {
+        font-size: 28px !important;
+        margin-bottom: 16px !important;
+        line-height: 1.2 !important;
+    }
+
+    .maiten-paragraph {
+        font-size: 14px !important;
+        margin-bottom: 14px !important;
+        line-height: 1.5 !important;
+    }
+
+    .maiten-features-grid {
+        grid-template-columns: 1fr 1fr !important;
+        gap: 8px 20px !important;
+        margin-top: 25px !important;
+        margin-bottom: 25px !important;
+    }
+
+    .maiten-feature {
+        padding: 14px !important;
+    }
+
+    .maiten-icon {
+        width: 20px !important;
+        height: 20px !important;
+        margin-bottom: 10px !important;
+    }
+
+    .maiten-feature-title {
+        font-size: 14px !important;
+        margin-bottom: 6px !important;
+    }
+
+    .maiten-feature-desc {
+        font-size: 12px !important;
+        line-height: 1.4 !important;
+    }
+
+    .maiten-btn-contact {
+        padding: 11px 24px !important;
+        font-size: 14px !important;
+    }
+}
+
 /* Optimización para touch devices */
 @media (hover: none) and (pointer: coarse) {
     .maiten-feature:hover {
@@ -2915,82 +3162,6 @@ p.lead {
     .maiten-btn-contact {
         padding: 15px 30px; /* Área táctil más grande */
     }
-}
-
-
-
-
-
-
-
-
-/* Laptops grandes (1366px - 1599px) */
-@media (min-width: 1366px) and (max-width: 1599px) {
-  .maiten-section {
-    padding: 80px 20px;
-  }
-
-  .maiten-container {
-    max-width: 1500px;
-    gap: 80px;
-  }
-
-  .maiten-img-principal {
-    border-radius: 20px;
-  }
-
-  .maiten-floating-img {
-    width: 260px;
-    height: 180px;
-    bottom: -20px;
-    right: -20px;
-    border-radius: 10px;
-  }
-
-  .maiten-upper-title {
-    font-size: 13px;
-    margin-bottom: 15px;
-  }
-
-  .maiten-main-title {
-    font-size: 48px;
-    margin-bottom: 30px;
-  }
-
-  .maiten-paragraph {
-    font-size: 16px;
-    margin-bottom: 25px;
-  }
-
-  .maiten-features-grid {
-    gap: 10px 40px;
-    margin-top: 50px;
-    margin-bottom: 50px;
-  }
-
-  .maiten-feature {
-    padding: 20px;
-  }
-
-  .maiten-icon {
-    width: 25px;
-    height: 25px;
-    margin-bottom: 15px;
-  }
-
-  .maiten-feature-title {
-    font-size: 16px;
-    margin-bottom: 10px;
-  }
-
-  .maiten-feature-desc {
-    font-size: 14px;
-  }
-
-  .maiten-btn-contact {
-    padding: 15px 30px;
-    font-size: 15px;
-  }
 }
 
 /* CIERRE NUESTRA HISTORIA */
@@ -3536,6 +3707,77 @@ p.lead {
   }
 }
 
+/* Laptops grandes (1366px - 1599px) */
+@media (min-width: 1366px) and (max-width: 1599px) {
+  .maiten_testimonials_container_x7a2 {
+    padding: 40px 60px;
+  }
+
+  .maiten_title_91b {
+    font-size: 44px;
+    margin: 10px 0 34px 0;
+  }
+
+  .maiten_cards_wrap_3kz {
+    max-width: 1200px;
+    gap: 28px;
+  }
+
+  .maiten_card_item_v01,
+  .maiten_card_item_v02,
+  .maiten_card_item_v03 {
+    padding: 28px 28px 20px 28px;
+    min-height: 230px;
+    border-radius: 18px;
+  }
+
+  .maiten_quote_icon_kq {
+    font-size: 100px;
+    margin-bottom: -30px;
+  }
+
+  .maiten_card_text_tm {
+    font-size: 14px;
+    margin: 8px 0 18px 0;
+    max-height: 110px;
+  }
+
+  .maiten_author_name_21 {
+    font-size: 15px;
+  }
+
+  .maiten_author_role_33 {
+    font-size: 13px;
+  }
+
+  .maiten_controls_7m {
+    margin-top: 32px;
+    gap: 18px;
+  }
+
+  .maiten_control_btn_prev_4a,
+  .maiten_control_btn_next_4b {
+    width: 48px;
+    height: 48px;
+    font-size: 18px;
+  }
+
+  .maiten_indicator_dot_active_6c {
+    width: 26px;
+    height: 8px;
+  }
+
+  .maiten_indicator_dot_inactive_6d {
+    width: 8px;
+    height: 8px;
+  }
+
+  .maiten_star_filled_k9,
+  .maiten_star_empty_k9 {
+    font-size: 18px;
+  }
+}
+
 /* Pantallas extra grandes (1920px+) - TAMAÑOS ORIGINALES */
 @media (min-width: 1920px) {
   .maiten_testimonials_container_x7a2 {
@@ -3607,6 +3849,89 @@ p.lead {
   }
 }
 
+/* 🎯 CRÍTICO: HP 245 G7 - Altura pequeña (max-height: 700px) */
+@media screen and (max-height: 700px) and (min-width: 768px) {
+  .maiten_testimonials_container_x7a2 {
+    padding: 30px 20px !important;
+  }
+
+  .maiten_title_91b {
+    font-size: 35px !important;
+    margin: 8px 0 22px 0 !important;
+  }
+
+  .maiten_cards_wrap_3kz {
+    grid-template-columns: repeat(3, 1fr) !important;
+    gap: 16px !important;
+    max-width: 1000px !important; /* 👈 CAMBIO: era 100%, ahora limita el ancho */
+    margin: 0 auto !important; /* 👈 NUEVO: centra el contenedor */
+  
+  }
+
+  .maiten_card_item_v01,
+  .maiten_card_item_v02,
+  .maiten_card_item_v03 {
+    padding: 18px 18px 16px 18px !important;
+    min-height: 165px !important;
+    border-radius: 14px !important;
+  }
+
+  .maiten_quote_icon_kq {
+    font-size: 65px !important;
+    margin-bottom: -20px !important;
+  }
+
+  .maiten_card_text_tm {
+    font-size: 12px !important;
+    margin: 5px 0 12px 0 !important;
+    max-height: 75px !important;
+    line-height: 1.5 !important;
+  }
+
+  .maiten_avatar_circle_g1,
+  .maiten_avatar_circle_g2,
+  .maiten_avatar_circle_g3 {
+    width: 35px !important;
+    height: 35px !important;
+    flex: 0 0 35px !important;
+  }
+
+  .maiten_author_name_21 {
+    font-size: 13px !important;
+  }
+
+  .maiten_author_role_33 {
+    font-size: 11px !important;
+  }
+
+  .maiten_star_filled_k9,
+  .maiten_star_empty_k9 {
+    font-size: 14px !important;
+  }
+
+  .maiten_controls_7m {
+    margin-top: 20px !important;
+    gap: 14px !important;
+  }
+
+  .maiten_control_btn_prev_4a,
+  .maiten_control_btn_next_4b {
+    width: 40px !important;
+    height: 40px !important;
+    font-size: 16px !important;
+  }
+
+  .maiten_indicator_dot_active_6c {
+    width: 20px !important;
+    height: 6px !important;
+  }
+
+  .maiten_indicator_dot_inactive_6d {
+    width: 6px !important;
+    height: 6px !important;
+  }
+}
+
 /* Optimización para touch devices */
 @media (hover: none) and (pointer: coarse) {
   .maiten_card_item_v01:hover,
@@ -3628,83 +3953,7 @@ p.lead {
   }
 }
 
-
-
-
-
-
-/* Laptops grandes (1366px - 1599px) */
-@media (min-width: 1366px) and (max-width: 1599px) {
-  .maiten_testimonials_container_x7a2 {
-    padding: 40px 60px;
-  }
-
-  .maiten_title_91b {
-    font-size: 44px;
-    margin: 10px 0 34px 0;
-  }
-
-  .maiten_cards_wrap_3kz {
-    max-width: 1200px;
-    gap: 28px;
-  }
-
-  .maiten_card_item_v01,
-  .maiten_card_item_v02,
-  .maiten_card_item_v03 {
-    padding: 28px 28px 20px 28px;
-    min-height: 230px;
-    border-radius: 18px;
-  }
-
-  .maiten_quote_icon_kq {
-    font-size: 100px;
-    margin-bottom: -30px;
-  }
-
-  .maiten_card_text_tm {
-    font-size: 14px;
-    margin: 8px 0 18px 0;
-    max-height: 110px;
-  }
-
-  .maiten_author_name_21 {
-    font-size: 15px;
-  }
-
-  .maiten_author_role_33 {
-    font-size: 13px;
-  }
-
-  .maiten_controls_7m {
-    margin-top: 32px;
-    gap: 18px;
-  }
-
-  .maiten_control_btn_prev_4a,
-  .maiten_control_btn_next_4b {
-    width: 48px;
-    height: 48px;
-    font-size: 18px;
-  }
-
-  .maiten_indicator_dot_active_6c {
-    width: 26px;
-    height: 8px;
-  }
-
-  .maiten_indicator_dot_inactive_6d {
-    width: 8px;
-    height: 8px;
-  }
-
-  .maiten_star_filled_k9,
-  .maiten_star_empty_k9 {
-    font-size: 18px;
-  }
-}
 /* CIERRE TESTIMONIOS */
-
 
 
 
@@ -4011,6 +4260,9 @@ p.lead {
   transform: translateY(0);
 }
 
+
+
+
 /* ============================================
    RESPONSIVE BREAKPOINTS
    ============================================ */
@@ -4231,6 +4483,97 @@ p.lead {
   }
 }
 
+/* Laptops grandes (1366px - 1599px) */
+@media (min-width: 1366px) and (max-width: 1599px) {
+  .contacto_maiten_contenedor_general {
+    max-width: 1200px;
+    gap: 150px;
+    padding: 60px 40px;
+    margin-top: 50px;
+  }
+
+  .contacto_maiten_titulo {
+    font-size: 42px;
+  }
+
+  .contacto_maiten_subtitulo {
+    font-size: 16px;
+    margin-bottom: 40px;
+  }
+
+  .contacto_maiten_grupo {
+    margin-bottom: 22px;
+  }
+
+  .contacto_maiten_label {
+    font-size: 14px;
+  }
+
+  .contacto_maiten_input,
+  .contacto_maiten_textarea {
+    padding: 14px;
+    font-size: 14px;
+  }
+
+  .contacto_maiten_textarea {
+    min-height: 120px;
+  }
+
+  .contacto_maiten_contador {
+    font-size: 12px;
+  }
+
+  .contacto_maiten_boton_enviar {
+    margin-top: 20px;
+    padding: 16px;
+    font-size: 16px;
+  }
+
+  .contacto_maiten_info_item p {
+    font-size: 14px;
+  }
+
+  .contacto_maiten_info_icono {
+    font-size: 20px;
+  }
+
+  .contacto_maiten_mapa iframe {
+    height: 220px;
+    border-radius: 14px;
+  }
+
+  .contacto_maiten_boton_whatsapp {
+    margin-top: 20px;
+    padding: 18px;
+    font-size: 16px;
+  }
+
+  .custom-alert {
+    padding: 40px;
+    border-radius: 20px;
+  }
+
+  .alert-icon {
+    width: 80px;
+    height: 80px;
+    font-size: 40px;
+    margin-bottom: 20px;
+  }
+
+  .alert-title {
+    font-size: 24px;
+  }
+
+  .alert-message {
+    font-size: 16px;
+    margin-bottom: 25px;
+  }
+
+  .alert-button {
+    font-size: 16px;
+  }
+}
+
 /* Pantallas extra grandes (1920px+) - TAMAÑOS ORIGINALES */
 @media (min-width: 1920px) {
   .contacto_maiten_contenedor_general {
@@ -4324,6 +4667,109 @@ p.lead {
   }
 }
 
+/* 🎯 CRÍTICO: HP 245 G7 - Altura pequeña (max-height: 700px) */
+@media screen and (max-height: 700px) and (min-width: 768px) {
+  .contacto_maiten_contenedor_general {
+    grid-template-columns: 1fr 1fr !important;
+    gap: 35px !important;
+    padding: 35px 20px !important;
+    margin-top: 30px !important;
+    max-width: 80% !important;
+  }
+
+  .contacto_maiten_titulo {
+    font-size: 28px !important;
+    margin-bottom: 8px !important;
+  }
+
+  .contacto_maiten_subtitulo {
+    font-size: 14px !important;
+    margin-bottom: 20px !important;
+  }
+
+  .contacto_maiten_grupo {
+    margin-bottom: 14px !important;
+  }
+
+  .contacto_maiten_label {
+    margin-bottom: 6px !important;
+    font-size: 13px !important;
+  }
+
+  .contacto_maiten_input,
+  .contacto_maiten_textarea {
+    padding: 10px !important;
+    font-size: 13px !important;
+  }
+
+  .contacto_maiten_textarea {
+    min-height: 80px !important;
+  }
+
+  .contacto_maiten_contador {
+    font-size: 11px !important;
+    margin-top: 4px !important;
+  }
+
+  .contacto_maiten_boton_enviar {
+    margin-top: 14px !important;
+    padding: 11px !important;
+    font-size: 14px !important;
+  }
+
+  .contacto_maiten_info_item {
+    margin-bottom: 14px !important;
+  }
+
+  .contacto_maiten_info_item p {
+    font-size: 13px !important;
+  }
+
+  .contacto_maiten_info_icono {
+    font-size: 18px !important;
+    width: 35px !important;
+    height: 35px !important;
+  }
+
+  .contacto_maiten_mapa iframe {
+    height: 160px !important;
+    border-radius: 12px !important;
+  }
+
+  .contacto_maiten_boton_whatsapp {
+    margin-top: 14px !important;
+    padding: 12px !important;
+    font-size: 14px !important;
+  }
+
+  .custom-alert {
+    padding: 30px 25px !important;
+    border-radius: 16px !important;
+  }
+
+  .alert-icon {
+    width: 65px !important;
+    height: 65px !important;
+    font-size: 32px !important;
+    margin-bottom: 15px !important;
+  }
+
+  .alert-title {
+    font-size: 20px !important;
+    margin-bottom: 12px !important;
+  }
+
+  .alert-message {
+    font-size: 14px !important;
+    margin-bottom: 20px !important;
+  }
+
+  .alert-button {
+    font-size: 14px !important;
+    padding: 11px 24px !important;
+  }
+}
+
 /* Optimización para touch devices */
 @media (hover: none) and (pointer: coarse) {
   .contacto_maiten_input,
@@ -4337,103 +4783,7 @@ p.lead {
   }
 }
 
-
-
-
-
-/* Laptops grandes (1366px - 1599px) */
-@media (min-width: 1366px) and (max-width: 1599px) {
-  .contacto_maiten_contenedor_general {
-    max-width: 1200px;
-    gap: 150px;
-    padding: 60px 40px;
-    margin-top: 50px;
-  }
-
-  .contacto_maiten_titulo {
-    font-size: 42px;
-  }
-
-  .contacto_maiten_subtitulo {
-    font-size: 16px;
-    margin-bottom: 40px;
-  }
-
-  .contacto_maiten_grupo {
-    margin-bottom: 22px;
-  }
-
-  .contacto_maiten_label {
-    font-size: 14px;
-  }
-
-  .contacto_maiten_input,
-  .contacto_maiten_textarea {
-    padding: 14px;
-    font-size: 14px;
-  }
-
-  .contacto_maiten_textarea {
-    min-height: 120px;
-  }
-
-  .contacto_maiten_contador {
-    font-size: 12px;
-  }
-
-  .contacto_maiten_boton_enviar {
-    margin-top: 20px;
-    padding: 16px;
-    font-size: 16px;
-  }
-
-  .contacto_maiten_info_item p {
-    font-size: 14px;
-  }
-
-  .contacto_maiten_info_icono {
-    font-size: 20px;
-  }
-
-  .contacto_maiten_mapa iframe {
-    height: 220px;
-    border-radius: 14px;
-  }
-
-  .contacto_maiten_boton_whatsapp {
-    margin-top: 20px;
-    padding: 18px;
-    font-size: 16px;
-  }
-
-  .custom-alert {
-    padding: 40px;
-    border-radius: 20px;
-  }
-
-  .alert-icon {
-    width: 80px;
-    height: 80px;
-    font-size: 40px;
-    margin-bottom: 20px;
-  }
-
-  .alert-title {
-    font-size: 24px;
-  }
-
-  .alert-message {
-    font-size: 16px;
-    margin-bottom: 25px;
-  }
-
-  .alert-button {
-    font-size: 16px;
-  }
-}
-
 /* CIERRE CONTACTO */
-
 
 
 
