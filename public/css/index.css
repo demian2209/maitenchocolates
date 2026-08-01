@@ -91,7 +91,7 @@
   display: block;
   filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.3));
   position: relative;
-  top: -20px;
+  top: -20px ;
 }
 
 .badge {
@@ -184,6 +184,210 @@ p.lead {
   height: 60px;
   background: white;
 }
+
+
+
+
+
+/* ============================
+   ESTILOS NAVBAR DIVIDIDO
+   ============================ */
+
+.split-header {
+  position: absolute;
+  top: 35px;
+  
+  /* --- CAMBIOS PARA ACERCAR AL CENTRO --- */
+  width: 100%;
+  max-width: 1200px;  /* <--- Controla la distancia. Menos px = Más cerca del logo */
+  left: 0;
+  right: 0;          
+  margin: 0 auto;    
+  padding: 0 20px;
+  z-index: 100;
+  display: flex;
+  justify-content: space-between; /* Los empuja a los bordes de tu max-width */
+  align-items: center;
+  pointer-events: auto;
+}
+
+/* Estilo de las "Cajas/Islas" con efecto cristal */
+.nav-island {
+  display: flex;
+  gap: 80px;
+  padding: 12px 50px;
+  background: rgba(255, 255, 255, 0.1); /* Blanco muy transparente */
+  backdrop-filter: blur(8px);           /* Efecto borroso */
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 30px; /* Bordes muy redondeados */
+  pointer-events: auto; /* Reactiva los clics dentro de las islas */
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.nav-link {
+  color: #fff;
+  text-decoration: none;
+  font-family: 'Playfair Display', serif;
+  font-size: 1rem;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+/* Efecto hover sutil */
+.nav-link::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 1px;
+  bottom: -2px;
+  left: 0;
+  background-color: white;
+  transition: width 0.3s;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+/* Ocultar elementos móviles por defecto */
+.mobile-only, .mobile-menu {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  /* 1. Ajuste del contenedor principal en móvil */
+  .split-header {
+    top: 15px;
+    padding: 0 20px;
+    justify-content: flex-end; /* Alinea el botón hamburguesa a la derecha */
+    max-width: 100%;
+  }
+
+  /* Ocultamos las "islas" de escritorio */
+  .desktop-only {
+    display: none;
+  }
+
+  /* 2. Botón Hamburguesa (El disparador) */
+  .hamburger {
+    display: block;
+    pointer-events: auto;
+    background: rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 8px;
+    cursor: pointer;
+    padding: 10px;
+    z-index: 200;
+  }
+
+  .bar {
+    display: block;
+    width: 22px;
+    height: 2px;
+    margin: 5px auto;
+    background-color: white;
+    transition: all 0.3s ease;
+  }
+
+  /* 3. Panel del Menú Móvil (Estilo Finka) */
+  .mobile-menu {
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background-color: #1a1a18; /* Fondo oscuro sólido */
+    z-index: 300;
+    padding: 30px;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+  }
+
+  .mobile-menu.active {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  /* 4. Cabecera interna del menú (Solo la X) */
+  .mobile-menu-header {
+    display: flex;
+    justify-content: flex-end; /* Empuja la X a la derecha */
+    align-items: center;
+    width: 100%;
+    margin-bottom: 10px;
+  }
+
+  .close-menu {
+    background: none;
+    border: none;
+    color: #ffffff;
+    font-size: 3rem;
+    line-height: 1;
+    cursor: pointer;
+    font-weight: 200;
+  }
+
+  /* 5. Línea divisora */
+  .mobile-divider {
+    width: 100%;
+    height: 1px;
+    background-color: rgba(255, 255, 255, 0.1);
+    margin-bottom: 50px; /* Espacio antes de los links */
+  }
+
+  /* 6. Lista de hipervínculos CENTRADOS */
+  .mobile-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centra los items horizontalmente */
+    justify-content: center;
+    gap: 30px; /* Espacio vertical entre links */
+  }
+
+  .mobile-link {
+    color: #e5e5e5;
+    text-decoration: none;
+    font-size: 1.4rem;
+    font-family: 'Playfair Display', serif;
+    letter-spacing: 1px;
+    text-align: center;
+    transition: color 0.3s ease;
+  }
+
+  .mobile-link:active {
+    color: #ffffff;
+    transform: scale(0.95);
+  }
+
+  .mobile-link.highlight {
+    color: #8da87d; /* Color verde destacado para contacto */
+    font-weight: 600;
+    margin-top: 10px;
+  }
+}
+
+
+  
+
+/* ============================
+   CIERRE ESTILOS NAVBAR DIVIDIDO
+   ============================ */
+
+
+
+
+
 
 /* ============================================
    RESPONSIVE BREAKPOINTS
