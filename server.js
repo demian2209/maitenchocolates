@@ -2,12 +2,12 @@ require('dotenv').config();
 
 const express = require('express');
 const path = require('path');
-const fetch = require('node-fetch');
 const rateLimit = require('express-rate-limit');
 const { createClient } = require('@supabase/supabase-js');
 
 const app = express();
 const PORT = process.env.PORT || 3000;
+app.set('trust proxy', 1);
 
 // Validar variables de entorno
 if (!process.env.SUPABASE_URL || !process.env.SUPABASE_KEY) {
@@ -97,13 +97,12 @@ app.post('/api/contacto', contactoLimiter, async (req, res) => {
   }
 
   try {
-    const { data, error } = await supabase
+    const { error } = await supabase
       .from('contacto')
-      .insert([{ nombre: nombreLimpio, email: emailLimpio, mensaje: mensajeLimpio }])
-      .select();
+      .insert([{ nombre: nombreLimpio, email: emailLimpio, mensaje: mensajeLimpio }]);
 
     if (error) {
-      console.error('Error Supabase al guardar contacto');
+      console.error('Error Supabase al guardar contacto:', error);
       return res.status(500).json({
         exito: false,
         mensaje: 'Error al enviar el mensaje'

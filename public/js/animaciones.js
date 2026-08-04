@@ -15,7 +15,7 @@ const animationObserver = new IntersectionObserver((entries) => {
     if (entry.isIntersecting) {
       // Agregar clase 'visible' para activar animación
       entry.target.classList.add('visible');
-      
+
       // Opcional: Dejar de observar después de animar (animación solo una vez)
       // animationObserver.unobserve(entry.target);
     } else {
@@ -27,7 +27,7 @@ const animationObserver = new IntersectionObserver((entries) => {
 
 // Inicializar cuando el DOM esté listo
 document.addEventListener('DOMContentLoaded', () => {
-  
+
   // Seleccionar TODOS los elementos con clases de animación
   const animatedElements = document.querySelectorAll(`
     .animate-on-scroll,
@@ -41,13 +41,12 @@ document.addEventListener('DOMContentLoaded', () => {
     .animate-blur-right,
     .animate-blur-stagger
   `);
-  
+
   // Observar cada elemento
   animatedElements.forEach(element => {
     animationObserver.observe(element);
   });
-  
-  console.log(`🎬 Observando ${animatedElements.length} elementos animados`);
+
 });
 
 // Función opcional para animar elementos al cargar la página
@@ -62,3 +61,12 @@ function animateOnLoad() {
 
 // Ejecutar animación del hero al cargar
 window.addEventListener('load', animateOnLoad);
+
+
+// Ocultar tooltip de WhatsApp después de 10 segundos
+setTimeout(() => {
+  const tooltip = document.getElementById('whatsappTooltip');
+  if (tooltip) {
+    tooltip.classList.add('hidden');
+  }
+}, 10000);

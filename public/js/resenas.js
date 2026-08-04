@@ -3,7 +3,6 @@
 let resenasData = [];
 let currentPage = 0;
 
-// Reseñas complementarias reales de Google
 const resenasComplementarias = [
   {
     author_name: "Guia Sanvi",
@@ -21,76 +20,57 @@ const resenasComplementarias = [
   }
 ];
 
+// Genera un avatar SVG con iniciales, reutilizable tanto para
+// fallback preventivo como para el listener de error de imagen
+function generarAvatarIniciales(nombre, indexColor) {
+  const nombres = nombre.split(' ');
+  const iniciales = nombres.length >= 2
+    ? nombres[0][0] + nombres[1][0]
+    : nombres[0].substring(0, 2);
+  const colores = ['#d4a574', '#8d6e63', '#5d4037', '#9bbf8f', '#ba9377'];
+  const color = colores[indexColor % colores.length];
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="44" height="44"><circle cx="22" cy="22" r="22" fill="${color}"/><text x="50%" y="50%" text-anchor="middle" dy=".35em" fill="white" font-size="16" font-weight="bold" font-family="Arial">${iniciales.toUpperCase()}</text></svg>`;
+  return `data:image/svg+xml;base64,${btoa(svg)}`;
+}
+
 async function cargarResenas() {
   const container = document.getElementById('lista-resenas');
   const ratingContainer = document.getElementById('rating-general');
-  
+
   if (!container || !ratingContainer) {
-    console.error('❌ No se encontraron los contenedores de reseñas');
+    console.error('No se encontraron los contenedores de reseñas');
     return;
   }
-  
+
   container.innerHTML = '<p style="text-align: center; padding: 2rem;">Cargando reseñas...</p>';
-  
+
   try {
     const response = await fetch('/api/resenas');
-    
+
     if (!response.ok) {
       throw new Error('Error al cargar reseñas');
     }
-    
+
     const data = await response.json();
-    console.log('✅ Datos recibidos de Google:', data);
-    
-    // Filtrar reseñas de 4-5 estrellas de Google
+
     let resenasGoogle = (data.reviews || []).filter(r => r.rating >= 4);
-    console.log(`✅ Reseñas de Google (4-5 estrellas): ${resenasGoogle.length}`);
-    
-    // Si hay menos de 6, agregar complementarias
+
     if (resenasGoogle.length < 6) {
       const necesarias = 6 - resenasGoogle.length;
       resenasData = [...resenasGoogle, ...resenasComplementarias.slice(0, necesarias)];
-      console.log(`✅ Agregadas ${necesarias} reseñas complementarias`);
     } else {
       resenasData = resenasGoogle.slice(0, 6);
     }
-    
-    console.log(`✅ Total de reseñas a mostrar: ${resenasData.length}`);
 
-
-
-
-    // Agrega esto:
-    console.log('=== VERIFICACIÓN DE FOTOS ===');
-    resenasData.forEach((r, i) => {
-      console.log(`${i+1}. ${r.author_name}`);
-      console.log(`   Foto: ${r.profile_photo_url}`);
-      console.log(`   Tipo: ${r.profile_photo_url?.includes('googleusercontent') ? 'Google' : 'SVG/Placeholder'}`);
-    });
-
-
-
-
-
-
-
-
-    
-    // Mostrar todas las reseñas en consola
-    resenasData.forEach((r, i) => {
-      console.log(`${i+1}. ${r.author_name} - ${r.rating} ⭐`);
-    });
-    
-    // Ocultar rating general
     ratingContainer.style.display = 'none';
-    
+
     if (resenasData.length > 0) {
       mostrarResenas();
     } else {
       container.innerHTML = '<p style="text-align: center;">No hay reseñas disponibles.</p>';
     }
   } catch (error) {
-    console.error('❌ Error:', error);
+    console.error('Error al cargar reseñas:', error);
     container.innerHTML = `
       <div style="text-align: center; padding: 2rem;">
         <p>Error al cargar las reseñas</p>
@@ -100,105 +80,104 @@ async function cargarResenas() {
   }
 }
 
+
+// NUEVA FUNCION ANTI XSS (Protege contra inyeccion de codigo Malicioso --- REVISION DE CODIGO ARROJO AÑADIR ESTA FUNCION)
+function escapeHtml(s) {
+  return String(s)
+    .replaceAll('&', '&amp;')
+    .replaceAll('<', '&lt;')
+    .replaceAll('>', '&gt;')
+    .replaceAll('"', '&quot;')
+    .replaceAll("'", '&#39;');
+}
+
+
 function mostrarResenas() {
   const container = document.getElementById('lista-resenas');
   const totalPages = Math.ceil(resenasData.length / 3);
   const start = currentPage * 3;
   const resenasActuales = resenasData.slice(start, start + 3);
-  
-  // Primero crear el HTML
+
   const tarjetasHTML = resenasActuales.map((review, index) => {
-    // Procesar URL de Google para agregar parámetro de tamaño correcto
+    // Fallback PREVENTIVO: si no hay foto, generamos el avatar
+    // de iniciales ANTES de renderizar, evitando el src="undefined"
     let photoUrl = review.profile_photo_url;
     if (photoUrl && photoUrl.includes('googleusercontent')) {
-      // Limpiar parámetros existentes y agregar el correcto
       photoUrl = photoUrl.split('=s')[0] + '=s100-c';
-      console.log(`Foto procesada para ${review.author_name}: ${photoUrl}`);
+    } else if (!photoUrl) {
+      photoUrl = generarAvatarIniciales(review.author_name, index);
     }
-    
+
     return `
-      <div class="maiten_card_item_v0${(index % 3) + 1}">
-        <span class="maiten_quote_icon_kq">&ldquo;</span>
-        <p class="maiten_card_text_tm">${truncarTexto(review.text || 'Excelente experiencia en Maitén Chocolates.', 180)}</p>
-        <div class="maiten_stars_container_s8">
-          ${generarEstrellas(review.rating)}
-        </div>
-        <hr class="maiten_separator_0p">
-        <div class="maiten_author_row_z9">
-          <div class="maiten_avatar_circle_g${(index % 3) + 1}">
-            <img 
-              src="${photoUrl}" 
-              alt="${review.author_name}"
-              class="maiten_avatar_img_r8"
-              data-index="${start + index}"
-            >
-          </div>
-          <div class="maiten_author_text_w2">
-            <div class="maiten_author_name_21">${review.author_name}</div>
-            <div class="maiten_author_role_33">${getSubtitle(review)}</div>
-          </div>
-        </div>
+  <div class="maiten_card_item_v0${(index % 3) + 1}">
+    <span class="maiten_quote_icon_kq">&ldquo;</span>
+    <p class="maiten_card_text_tm">${truncarTexto(escapeHtml(review.text || 'Excelente experiencia en Maitén Chocolates.'), 180)}</p>
+    <div class="maiten_stars_container_s8">
+      ${generarEstrellas(review.rating)}
+    </div>
+    <hr class="maiten_separator_0p">
+    <div class="maiten_author_row_z9">
+      <div class="maiten_avatar_circle_g${(index % 3) + 1}">
+        <img 
+          src="${photoUrl}" 
+          alt="${escapeHtml(review.author_name)}"
+          class="maiten_avatar_img_r8"
+          data-index="${start + index}"
+        >
       </div>
-    `;
+      <div class="maiten_author_text_w2">
+        <div class="maiten_author_name_21">${escapeHtml(review.author_name)}</div>
+        <div class="maiten_author_role_33">${getSubtitle(review)}</div>
+      </div>
+    </div>
+  </div>
+`;
   }).join('');
-  
+
   container.innerHTML = `
     <div class="maiten_cards_wrap_3kz">
       ${tarjetasHTML}
     </div>
     
     <div class="maiten_controls_7m">
-      <button class="maiten_control_btn_prev_4a" onclick="anteriorPagina()" ${currentPage === 0 ? 'disabled style="opacity:0.5;cursor:not-allowed;"' : ''}>
+      <button class="maiten_control_btn_prev_4a" aria-label="Reseña anterior" onclick="anteriorPagina()" ${currentPage === 0 ? 'disabled style="opacity:0.5;cursor:not-allowed;"' : ''}>
         ‹
       </button>
       
       <div class="maiten_indicator_2b">
-        ${Array.from({length: Math.max(1, totalPages)}, (_, i) => 
-          i === currentPage 
-            ? '<span class="maiten_indicator_dot_active_6c"></span>'
-            : '<span class="maiten_indicator_dot_inactive_6d"></span>'
-        ).join('')}
+        ${Array.from({ length: Math.max(1, totalPages) }, (_, i) =>
+    i === currentPage
+      ? '<span class="maiten_indicator_dot_active_6c"></span>'
+      : '<span class="maiten_indicator_dot_inactive_6d"></span>'
+  ).join('')}
       </div>
       
-      <button class="maiten_control_btn_next_4b" onclick="siguientePagina()" ${currentPage >= totalPages - 1 ? 'disabled style="opacity:0.5;cursor:not-allowed;"' : ''}>
+      <button class="maiten_control_btn_next_4b" aria-label="Reseña siguiente" onclick="siguientePagina()" ${currentPage >= totalPages - 1 ? 'disabled style="opacity:0.5;cursor:not-allowed;"' : ''}>
         ›
       </button>
     </div>
   `;
-  
-  // Agregar event listeners para las imágenes después de que el DOM esté actualizado
+
+  // El listener de error se mantiene como red de seguridad extra,
+  // por si Google devuelve una URL de foto que técnicamente existe
+  // pero falla al cargar (foto borrada, permisos, etc.)
   setTimeout(() => {
     const imagenes = container.querySelectorAll('.maiten_avatar_img_r8');
     imagenes.forEach((img, localIndex) => {
-      img.addEventListener('error', function() {
-        console.log(`Error cargando imagen para: ${this.alt}`);
+      img.addEventListener('error', function () {
         const reviewIndex = parseInt(this.getAttribute('data-index'));
         const review = resenasData[reviewIndex];
-        const nombres = review.author_name.split(' ');
-        const iniciales = nombres.length >= 2 
-          ? nombres[0][0] + nombres[1][0] 
-          : nombres[0].substring(0, 2);
-        const colores = ['#d4a574', '#8d6e63', '#5d4037', '#9bbf8f', '#ba9377'];
-        const color = colores[localIndex % colores.length];
-        
-        // Crear SVG como data URL
-        const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="44" height="44"><circle cx="22" cy="22" r="22" fill="${color}"/><text x="50%" y="50%" text-anchor="middle" dy=".35em" fill="white" font-size="16" font-weight="bold" font-family="Arial">${iniciales.toUpperCase()}</text></svg>`;
-        const base64 = btoa(svg);
-        this.src = `data:image/svg+xml;base64,${base64}`;
+        this.src = generarAvatarIniciales(review.author_name, localIndex);
       });
     });
   }, 100);
 }
 
-
-
-
-
 function generarEstrellas(rating) {
   const estrellaLlena = '★';
   const estrellaVacia = '☆';
   let estrellas = '';
-  
+
   for (let i = 1; i <= 5; i++) {
     if (i <= rating) {
       estrellas += `<span class="maiten_star_filled_k9">${estrellaLlena}</span>`;
@@ -206,7 +185,7 @@ function generarEstrellas(rating) {
       estrellas += `<span class="maiten_star_empty_k9">${estrellaVacia}</span>`;
     }
   }
-  
+
   return estrellas;
 }
 
@@ -231,12 +210,11 @@ function truncarTexto(texto, maxLength) {
 }
 
 function getSubtitle(review) {
-  if (review.rating === 5) return 'Cliente satisfecha';
+  if (review.rating === 5) return 'Cliente satisfecho/a';
   if (review.rating >= 4) return 'Cliente frecuente';
   return 'Cliente';
 }
 
-// Cargar reseñas al iniciar
 if (document.readyState === 'loading') {
   document.addEventListener('DOMContentLoaded', cargarResenas);
 } else {

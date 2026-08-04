@@ -4,8 +4,6 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Maitén Chocolates — Sabores que cuentan historias</title>
-
 
   <!-- SEO Meta Tags Básicos -->
   <title>Maitén Chocolates | Chocolatería Artesanal en San Vicente de Tagua Tagua</title>
@@ -71,14 +69,6 @@
   <!-- Precarga la imagen hero para mejorar LCP -->
   <link rel="preload" as="image" href="imagenes/hero-dekstop.webp" type="image/webp" media="(min-width: 769px)">
   <link rel="preload" as="image" href="imagenes/foto-hero.webp" type="image/webp" media="(max-width: 768px)">
-
-
-
-
-
-
-
-
 
 
 
@@ -285,8 +275,8 @@
             <li><a href="#menu" class="mobile-link">Productos</a></li>
             <li><a href="#galeria" class="mobile-link">Galería</a></li>
             <li><a href="#testimonios" class="mobile-link">Testimonios</a></li>
-            <li><a href="#historia" class="mobile-link">Nosotros</a></li>
-            <li><a href="#contacto" class="mobile-link ">Contacto</a></li>
+            <li><a href="#nosotros" class="mobile-link">Nosotros</a></li>
+            <li><a href="#contacto" class="mobile-link">Contacto</a></li>
           </ul>
         </div>
 
@@ -307,8 +297,8 @@
         <source media="(max-width: 768px)" srcset="imagenes/foto-hero.webp" width="768" height="800">
 
         <!--  Desktop -->
-        <img src="imagenes/hero-dekstop.webp" alt="Imagen principal Maitén Chocolates" class="hero-img" width="1920"
-          height="1080" fetchpriority="high" decoding="async">
+        <img src="imagenes/hero-dekstop.webp" alt="Imagen principal Maitén Chocolates" class="hero-img" width="1440"
+          height="1079" fetchpriority="high" decoding="async">
       </picture>
 
       <div class="hero-inner">
@@ -330,6 +320,8 @@
           <a href="#galeria" class="btn btn-outline">Galería</a>
         </div>
       </div>
+
+
     </section>
   </main>
   <!-- CIERRE HERO MAIN -->
@@ -374,22 +366,14 @@
       </div>
     </div>
 
-    <div class="products-grid animate-on-scroll" id="products-grid" aria-live="polite">
-    </div>
+    <div class="products-grid animate-on-scroll" id="products-grid" aria-live="polite"></div>
 
     <div class="menu-footer">
       <a href="https://menu.fu.do/maiténchocolates/qr-menu" class="btn-full-menu" target="_blank"
         rel="noopener noreferrer">Ver carta completa</a>
     </div>
   </section>
-  <style>
-    .product-card.hidden {
-      display: none !important;
-      opacity: 0;
-      transform: translateY(8px);
-      transition: none;
-    }
-  </style>
+
 
 
   <!-- CIERRE SECCION PRODUCTOS DESTACADOS -->
@@ -403,77 +387,77 @@
   <section class="gallery-custom-section" id="galeria">
     <div class="gallery-container-wrapper">
 
-      <h2 class="gallery-main-title animate-blur">Galería</h2>
+      <h2 class="gallery-main-title animate-on-scroll">Galería</h2>
 
       <div class="gallery-masonry-grid">
         <div class="gallery-column">
-          <div class="gallery-item animate-blur-stagger">
+          <div class="gallery-item animate-on-scroll">
             <img src="imagenes/galeria/img-1.webp" alt="Proceso artesanal de chocolates Maitén" class="gallery-img"
               width="600" height="800" loading="lazy" decoding="async">
           </div>
-          <div class="gallery-item animate-blur-stagger">
+          <div class="gallery-item animate-on-scroll">
             <img src="imagenes/galeria/img-2.webp" alt="Fachada del local Maitén Chocolates" class="gallery-img"
               width="600" height="450" loading="lazy" decoding="async">
           </div>
-          <div class="gallery-item animate-blur-stagger">
+          <div class="gallery-item animate-on-scroll">
             <img src="imagenes/galeria/img-3.webp" alt="Vista exterior del café" class="gallery-img" width="600"
               height="800" loading="lazy" decoding="async">
           </div>
-          <div class="gallery-item animate-blur-stagger">
+          <div class="gallery-item animate-on-scroll">
             <img src="imagenes/galeria/img-4.webp" alt="Detalle de la entrada del local" class="gallery-img" width="600"
               height="450" loading="lazy" decoding="async">
           </div>
-          <div class="gallery-item animate-blur-stagger">
+          <div class="gallery-item animate-on-scroll">
             <img src="imagenes/galeria/img-5.webp" alt="Trufas de chocolate artesanales" class="gallery-img" width="600"
               height="600" loading="lazy" decoding="async">
           </div>
         </div>
 
         <div class="gallery-column">
-          <div class="gallery-item animate-blur-stagger">
+          <div class="gallery-item animate-on-scroll">
             <img src="imagenes/galeria/img-6.webp" alt="Tabletas de chocolate artesanal" class="gallery-img" width="600"
               height="800" loading="lazy" decoding="async">
           </div>
-          <div class="gallery-item animate-blur-stagger">
+          <div class="gallery-item animate-on-scroll">
             <img src="imagenes/galeria/img-7.webp" alt="Bombones y chocolates surtidos" class="gallery-img" width="600"
               height="450" loading="lazy" decoding="async">
           </div>
-          <div class="gallery-item animate-blur-stagger">
+          <div class="gallery-item animate-on-scroll">
             <img src="imagenes/galeria/img-8.webp" alt="Interior del café con repostería" class="gallery-img"
               width="600" height="800" loading="lazy" decoding="async">
           </div>
-          <div class="gallery-item animate-blur-stagger">
+          <div class="gallery-item animate-on-scroll">
             <img src="imagenes/galeria/img-9.webp" alt="Ambiente acogedor del café" class="gallery-img" width="600"
               height="600" loading="lazy" decoding="async">
           </div>
-          <div class="gallery-item animate-blur-stagger">
+          <div class="gallery-item animate-on-scroll">
             <img src="imagenes/galeria/img-10.webp" alt="Mesa con productos de chocolatería" class="gallery-img"
               width="600" height="450" loading="lazy" decoding="async">
           </div>
         </div>
 
         <div class="gallery-column">
-          <div class="gallery-item animate-blur-stagger">
+          <div class="gallery-item animate-on-scroll">
             <img src="imagenes/galeria/img-11.webp" alt="Detalle de postres y chocolates" class="gallery-img"
               width="600" height="800" loading="lazy" decoding="async">
           </div>
-          <div class="gallery-item animate-blur-stagger">
+          <div class="gallery-item animate-on-scroll">
             <img src="imagenes/galeria/img-12.webp" alt="Presentación de productos gourmet" class="gallery-img"
               width="600" height="600" loading="lazy" decoding="async">
           </div>
-          <div class="gallery-item animate-blur-stagger">
+          <div class="gallery-item animate-on-scroll">
             <img src="imagenes/galeria/img-13.webp" alt="Ambiente interior de la chocolatería" class="gallery-img"
               width="600" height="450" loading="lazy" decoding="async">
           </div>
-          <div class="gallery-item animate-blur-stagger">
+          <div class="gallery-item animate-on-scroll">
             <img src="imagenes/galeria/img-14.webp" alt="Vitrina con productos artesanales" class="gallery-img"
               width="600" height="800" loading="lazy" decoding="async">
           </div>
-          <div class="gallery-item animate-blur-stagger">
+          <div class="gallery-item animate-on-scroll">
             <img src="imagenes/galeria/img-15.webp" alt="Espacio del café con clientes" class="gallery-img" width="600"
               height="450" loading="lazy" decoding="async">
           </div>
-          <div class="gallery-item animate-blur-stagger">
+          <div class="gallery-item animate-on-scroll">
             <img src="imagenes/galeria/img-16.webp" alt="Muestra de chocolates y repostería" class="gallery-img"
               width="600" height="600" loading="lazy" decoding="async">
           </div>
@@ -488,16 +472,15 @@
 
 
 
-
   <!-- SECCION NUESTRA HISTORIA -->
 
-  <div class="maiten-section">
-    <div class="maiten-container">
+  <div class="historia-section">
+    <div class="historia-container">
 
       <div class="maiten-visual animate-slide-left">
         <div class="maiten-main-img-wrapper">
           <img src="imagenes/img-local.webp" alt="Interior del local Maitén Chocolates" class="maiten-img-principal"
-            width="800" height="600" decoding="async">
+            width="800" height="1067" decoding="async">
           <div class="maiten-floating-img">
             <img src="imagenes/img-historia.webp" alt="Proceso artesanal de elaboración de chocolates" width="500"
               height="400" loading="lazy" decoding="async">
@@ -507,7 +490,7 @@
 
       <div class="maiten-content animate-slide-right" id="nosotros">
         <span class="maiten-upper-title">NUESTRA HISTORIA</span>
-        <h1 class="maiten-main-title">Artesanía con alma</h1>
+        <h2 class="maiten-main-title">Artesanía con alma</h2>
 
         <div class="maiten-text-block">
           <p class="maiten-paragraph">En Maitén Chocolates creemos que cada chocolate cuenta una historia. Desde 2020,
@@ -573,8 +556,8 @@
           </div>
         </div>
 
-        <a href="#contacto">
-          <button class="maiten-btn-contact">Contacto para eventos</button>
+        <a href="#contacto" class="maiten-btn-contact-link">
+          <span class="maiten-btn-contact">Contacto para eventos</span>
         </a>
       </div>
 
@@ -587,12 +570,13 @@
 
 
 
+
   <!-- SECCION TESTIMONIOS API -->
 
 
   <section id="testimonios" class="maiten_testimonials_container_x7a2">
-    <h2 class="maiten_title_91b animate-blur">Lo que dicen nuestros clientes</h2>
-    <div class="resenas-info animate-blur">
+    <h2 class="maiten_title_91b animate-on-scroll">Lo que dicen nuestros clientes</h2>
+    <div class="resenas-info animate-on-scroll">
       <div id="rating-general"></div>
     </div>
     <div id="lista-resenas"></div>
@@ -606,7 +590,7 @@
 
   <!-- SECCION CONTACTO -->
 
-  <div class="contacto_maiten_contenedor_general  " id="contacto">
+  <div class="contacto_maiten_contenedor_general  ">
 
     <div class="contacto_maiten_columna_formulario animate-slide-left">
 
@@ -710,7 +694,7 @@
       <div class="contacto_maiten_mapa">
         <iframe
           src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3902.3033052494648!2d-71.10465052426613!3d-34.45830717300674!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x966481e50f5a6e61%3A0x729bc0ac3098ca9d!2sMait%C3%A9n%20Chocolates!5e1!3m2!1ses-419!2scl!4v1766706929492!5m2!1ses-419!2scl"
-          loading="lazy">
+          title="Ubicación de Maitén Chocolates en Google Maps" loading="lazy">
         </iframe>
       </div>
 
@@ -769,19 +753,6 @@
 
         <p class="maiten_tagline">Hecho a mano · Ingredientes seleccionados</p>
 
-
-        <!-- Formulario input correo
-      <form class="maiten_subscribe_form" action="#" method="POST" onsubmit="return false;">
-        <label for="maiten_email" class="maiten_visually_hidden">Tu email</label>
-        <div class="maiten_subscribe_wrap">
-          <input id="maiten_email" class="maiten_subscribe_input" type="email" placeholder="Tu email">
-          <button class="maiten_send_btn" aria-label="Enviar">
-            <i class="bi bi-send-fill maiten_send_icon"></i>
-          </button>
-        </div>
-      </form>
-    Cierre Formulario input correo -->
-
       </div>
 
 
@@ -791,8 +762,8 @@
           <ul class="maiten_links_list">
             <li><a href="#menu" class="maiten_link">Nuestro Menú</a></li>
             <li><a href="#galeria" class="maiten_link">Galería</a></li>
-            <li><a href="#historia" class="maiten_link">Sobre Nosotros</a></li>
-            <li><a href="#opiniones" class="maiten_link">Testimonios</a></li>
+            <li><a href="#nosotros" class="maiten_link">Sobre Nosotros</a></li>
+            <li><a href="#testimonios" class="maiten_link">Testimonios</a></li>
           </ul>
         </div>
 
@@ -821,7 +792,7 @@
     <div class="maiten_footer_divider"></div>
 
     <div class="maiten_footer_bottom">
-      <div class="maiten_bottom_left">© 2025 Maitén Chocolates — Todos los derechos reservados</div>
+      <div class="maiten_bottom_left">© 2026 Maitén Chocolates — Todos los derechos reservados</div>
 
       <div class="maiten_bottom_center">
         <a class="maiten_social_btn" href="https://www.instagram.com/maiten_chocolates/" aria-label="Instagram"><i
@@ -841,14 +812,11 @@
 
 
 
-  <script src="/js/app.js"></script>
-  <script src="/js/productos.js"></script>
-  <script src="/js/resenas.js"></script>
-  <script src="/js/formulario.js"></script>
-  <script src="/js/animaciones.js"></script>
-  <script src="/js/navbar.js"></script>
-
-
+  <script src="/js/productos.js" defer></script>
+  <script src="/js/resenas.js" defer></script>
+  <script src="/js/formulario.js" defer></script>
+  <script src="/js/navbar.js" defer></script>
+  <script src="/js/animaciones.js" defer></script>
 
 
 
