@@ -58,6 +58,15 @@ app.get('/views/index.html', (req, res) => {
   res.redirect('/');
 });
 
+// Ruta productos
+app.get(['/productos', '/productos.html'], (req, res) => {
+  res.sendFile(path.join(__dirname, 'views', 'productos.html'));
+});
+
+app.get('/views/productos.html', (req, res) => {
+  res.redirect('/productos.html');
+});
+
 // ========================================
 // API de contacto
 // ========================================

@@ -2676,3 +2676,63 @@
    }
 
    /* Cierre Mensaje de error */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   #productos-maiten {
+     text-align: center;
+     color: #1a1a18;
+     font-size: 4.5rem;
+     padding-top: 50px;
+   }
+
+   @media (max-width: 768px) {
+     #productos-maiten {
+       font-size: 2.2rem;
+       padding: 0 1rem;
+     }
+   }
+
+   /* Contenedor e imagen responsiva para productos.html */
+   .productos-banner {
+     width: 100%;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     margin: 2rem 0;
+     padding: 0 1rem;
+     box-sizing: border-box;
+   }
+
+   .img-muñecos {
+     width: 100%;
+     max-width: 100%;
+     height: auto;
+     display: block;
+     margin: 0 auto;
+     border-radius: 12px;
+     box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+   }
+
+   @media (min-width: 769px) {
+     .img-muñecos {
+       width: 90%;
+       max-width: 90%;
+     }
+   }
